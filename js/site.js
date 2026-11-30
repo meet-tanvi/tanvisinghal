@@ -202,15 +202,59 @@
   if (!link || document.querySelector('.site-nav .work-menu')) return;
 
   var items = [
-    ['All Work', 'work.html'],
-    ['Corporate Communications & PR', 'work-corporate.html'],
-    ['Executive Communications', 'work-executive.html'],
-    ['Internal & Change Communications', 'work-internal.html'],
-    ['Marketing & Brand', 'work-marketing.html'],
-    ['Events & Exhibitions', 'work-marketing.html#events'],
-    ['Digital & Social Media', 'work-digital.html'],
-    ['CSR & Community Impact', 'work-impact.html']
-  ];
+  [
+    "All Work",
+    "work.html"
+  ],
+  [
+    "Communications & Reputation",
+    null
+  ],
+  [
+    "Corporate Communications & PR",
+    "work-corporate.html"
+  ],
+  [
+    "Executive Communications",
+    "work-executive.html"
+  ],
+  [
+    "Internal & Change Communications",
+    "work-internal.html"
+  ],
+  [
+    "Brand & Audience Engagement",
+    null
+  ],
+  [
+    "Marketing & Brand",
+    "work-marketing.html"
+  ],
+  [
+    "Events & Experiential Marketing",
+    "work-events.html"
+  ],
+  [
+    "Digital & Social Media",
+    "work-digital.html"
+  ],
+  [
+    "Partnerships & Impact",
+    null
+  ],
+  [
+    "Partnerships & Business Development",
+    "work-partnerships.html"
+  ],
+  [
+    "CSR & Community Impact",
+    "work-impact.html"
+  ],
+  [
+    "All Case Studies",
+    "case-studies.html"
+  ]
+];
   var holder = document.createElement('div');
   holder.className = 'work-menu';
   link.parentNode.insertBefore(holder, link);
@@ -229,6 +273,7 @@
   panel.id = 'work-menu-panel';
   panel.hidden = true;
   items.forEach(function (item, index) {
+    if (!item[1]) { var heading = document.createElement('div'); heading.className = 'work-menu-group'; heading.textContent = item[0]; panel.appendChild(heading); return; }
     var a = document.createElement('a');
     a.href = item[1];
     a.textContent = item[0];

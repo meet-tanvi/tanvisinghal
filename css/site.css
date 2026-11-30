@@ -948,3 +948,26 @@ a.writing-card:focus-visible {
 .work.work-landing .side ul { margin-top: .25rem; }
 .work.work-landing .related { max-width: 48rem; }
 #events { scroll-margin-top: calc(var(--header) + 1.25rem); }
+
+/* Expertise: high-contrast editorial band and clearly grouped direct links. */
+.expertise-band { background: linear-gradient(115deg,#13293d 0%,#173a63 52%,#235c9c 100%); color:#fff; padding-block:clamp(2.1rem,4vw,3.6rem); }
+.expertise-band h2 { color:#fff;font-size:clamp(1.8rem,3vw,2.35rem); }
+.expertise-band h2::after { content:"";display:block;width:1.5rem;height:2px;background:#ef7383;margin-top:.65rem; }
+.expertise-groups { display:grid;gap:1.25rem;margin-top:1.55rem; }
+.expertise-group { min-width:0; }
+.expertise-group h3 { font-family:var(--serif);font-size:clamp(1.22rem,1.8vw,1.48rem);font-weight:500;color:#fff;margin-bottom:.65rem; }
+.expertise-tiles { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem; }
+.expertise-tile { position:relative;display:flex;align-items:center;gap:.8rem;min-height:4.65rem;padding:.8rem 1rem;color:#13293d;background:#fff;border:1px solid rgba(255,255,255,.82);border-radius:5px;text-decoration:none;transition:background-color .18s,color .18s,border-color .18s; }
+.expertise-tile .area-icon { display:grid;place-items:center;flex:0 0 2.65rem;height:2.65rem;background:#e7f0f8;border-radius:5px;color:#174f87; }
+.expertise-tile .area-icon svg { width:1.6rem;height:1.6rem; }
+.expertise-tile strong { font-size:.94rem;line-height:1.35;flex:1;font-weight:600; }
+.expertise-arrow { color:#235c9c;flex:none;font-size:1.05rem; }
+.expertise-tile:hover,.expertise-tile:focus-visible { background:#e4f4ff;border-color:#fff; }
+.expertise-tile:focus-visible { outline:2px solid #fff;outline-offset:3px; }
+.side-group { margin-top:.95rem; }
+.side-group-title { font-weight:600;font-size:.76rem;line-height:1.4;color:var(--soft);margin:.55rem 0 .2rem; }
+.side .side-group ul { margin-top:0; }
+.work-menu-group { color:var(--soft);font-size:.72rem;font-weight:600;padding:.5rem .75rem .15rem;border-top:1px solid var(--line); }
+.site-nav .work-menu-panel { max-height:calc(100dvh - var(--header) - 1rem);overflow-y:auto; }
+@media(max-width:900px){ .expertise-tiles{grid-template-columns:repeat(2,minmax(0,1fr));} .site-nav .work-menu-panel{max-height:none;overflow:visible;} }
+@media(max-width:560px){ .expertise-tiles{grid-template-columns:1fr;} .expertise-tile{min-height:3.9rem;padding:.65rem .75rem;} .expertise-groups{gap:1.1rem;} }

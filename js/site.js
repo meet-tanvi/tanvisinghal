@@ -202,14 +202,14 @@
   if (!link || document.querySelector('.site-nav .work-menu')) return;
 
   var items = [
-    ['All work', 'work.html'],
-    ['Corporate communications & PR', 'work-corporate.html'],
-    ['Executive communications', 'work-executive.html'],
-    ['Internal & change communications', 'work-internal.html'],
-    ['Marketing & brand', 'work-marketing.html'],
-    ['Events & exhibitions', 'work-marketing.html#events'],
-    ['Digital & social media', 'work-digital.html'],
-    ['CSR & community impact', 'work-impact.html']
+    ['All Work', 'work.html'],
+    ['Corporate Communications & PR', 'work-corporate.html'],
+    ['Executive Communications', 'work-executive.html'],
+    ['Internal & Change Communications', 'work-internal.html'],
+    ['Marketing & Brand', 'work-marketing.html'],
+    ['Events & Exhibitions', 'work-marketing.html#events'],
+    ['Digital & Social Media', 'work-digital.html'],
+    ['CSR & Community Impact', 'work-impact.html']
   ];
   var holder = document.createElement('div');
   holder.className = 'work-menu';
@@ -257,3 +257,6 @@
     if (e.target.closest('a')) setOpen(false);
   });
 })();
+
+/* Keep writing samples contextual on older pages. */
+document.querySelectorAll('.site-nav > a[href="writing.html"]').forEach(function(a){a.remove();});

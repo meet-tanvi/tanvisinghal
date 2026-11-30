@@ -48,9 +48,11 @@
     .alt-home #expertise { padding-block: clamp(2rem, 3.6vw, 3rem); }
     .alt-home #expertise .alt-section-heading { margin-bottom: 1.1rem; }
     .alt-home #expertise .alt-section-heading h2 { font-size: clamp(1.5rem, 2.25vw, 1.95rem); }
-    .alt-home .alt-expertise { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 1.8rem; }
-    .alt-home .alt-area { display: flex; align-items: center; justify-content: space-between; gap: .85rem; min-width: 0; min-height: 4rem; padding-block: .75rem; border-top: 1px solid var(--line); text-decoration: none; }
-    .alt-home .alt-area strong { display: block; font-size: .94rem; font-weight: 600; line-height: 1.42; }
+    .alt-home .alt-expertise { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 1.35rem; }
+    .alt-home .alt-area { display: flex; align-items: center; justify-content: flex-start; gap: .75rem; min-width: 0; min-height: 5rem; padding-block: .85rem; border-top: 1px solid var(--line); text-decoration: none; }
+    .alt-home .area-icon { display: grid; place-items: center; width: 2.45rem; height: 2.45rem; flex: 0 0 2.45rem; border: 1px solid var(--line); border-radius: 8px; color: var(--accent); background: var(--surface); }
+    .alt-home .area-icon svg { width: 1.35rem; height: 1.35rem; }
+    .alt-home .alt-area strong { display: block; flex: 1; font-size: .94rem; font-weight: 600; line-height: 1.42; }
     .alt-home .alt-area .arrow { color: var(--accent); font-size: 1.05rem; flex: none; transition: transform .18s ease; }
     .alt-home .alt-area:hover strong { color: var(--accent); }
     .alt-home .alt-area:hover .arrow { transform: translate(2px, -2px); }
@@ -95,8 +97,7 @@
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <a href="work.html">Work</a>
-        <a href="writing.html">Writing</a>
-        <a href="experience.html">Experience</a>
+<a href="experience.html">Experience</a>
         <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
         
@@ -135,12 +136,14 @@
           </div>
         </div>
         <div class="alt-expertise">
-          <a class="alt-area" href="work-corporate.html"><strong>Corporate communications &amp; PR</strong><span class="arrow" aria-hidden="true">&nearr;</span></a>
-          <a class="alt-area" href="work-executive.html"><strong>Executive communications</strong><span class="arrow" aria-hidden="true">&nearr;</span></a>
-          <a class="alt-area" href="work-internal.html"><strong>Internal &amp; change communications</strong><span class="arrow" aria-hidden="true">&nearr;</span></a>
-          <a class="alt-area" href="work-marketing.html"><strong>Marketing, brand &amp; events</strong><span class="arrow" aria-hidden="true">&nearr;</span></a>
-          <a class="alt-area" href="work-digital.html"><strong>Digital &amp; social media</strong><span class="arrow" aria-hidden="true">&nearr;</span></a>
-          <a class="alt-area" href="work-impact.html"><strong>CSR &amp; community impact</strong><span class="arrow" aria-hidden="true">&nearr;</span></a>
+          <a class="alt-area" href="work-corporate.html"><span class="area-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 21V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v16M9 21v-5h6v5M8 7h2m4 0h2M8 11h2m4 0h2M2 21h20"/></svg></span><strong>Corporate Communications &amp; PR</strong><span class="arrow" aria-hidden="true">&nearr;</span></a>
+          <a class="alt-area" href="work-executive.html"><span class="area-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 18h.01M6 21h12M12 15v6M9 3h6a2 2 0 0 1 2 2v6a5 5 0 0 1-10 0V5a2 2 0 0 1 2-2ZM4 10v1a8 8 0 0 0 16 0v-1"/></svg></span><strong>Executive Communications</strong><span class="arrow" aria-hidden="true">&nearr;</span></a>
+          <a class="alt-area" href="work-internal.html"><span class="area-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M22 21v-2a4 4 0 0 0-3-3.9M16 3.2a4 4 0 0 1 0 7.6"/><circle cx="9" cy="7" r="4"/></svg></span><strong>Internal &amp; Change Communications</strong><span class="arrow" aria-hidden="true">&nearr;</span></a>
+          <a class="alt-area" href="work-marketing.html"><span class="area-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m3 11 16-6v14L3 13v-2ZM7 14l2 6h3l-2-5M22 10v4"/></svg></span><strong>Marketing &amp; Brand</strong><span class="arrow" aria-hidden="true">&nearr;</span></a>
+          <a class="alt-area" href="work-marketing.html#events"><span class="area-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18m-13 5h2m4 0h2"/></svg></span><strong>Events &amp; Exhibitions</strong><span class="arrow" aria-hidden="true">&nearr;</span></a>
+          <a class="alt-area" href="work-digital.html"><span class="area-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4M7 12l3-3 3 2 4-4"/></svg></span><strong>Digital &amp; Social Media</strong><span class="arrow" aria-hidden="true">&nearr;</span></a>
+          <a class="alt-area" href="work-impact.html"><span class="area-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-3 4.5 4.5 0 0 1 8 3c0 6-8 11-8 11Z"/><path d="M8 13h3l1-3 1 5 1-2h2"/></svg></span><strong>CSR &amp; Community Impact</strong><span class="arrow" aria-hidden="true">&nearr;</span></a>
+          <a class="alt-area" href="case-studies.html"><span class="area-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 9v11M12 13h5m-5 4h3"/></svg></span><strong>All Case Studies</strong><span class="arrow" aria-hidden="true">&nearr;</span></a>
         </div>
       </div>
     </section>
@@ -170,7 +173,7 @@
             <div class="alt-project-content">
               <span class="meta">REC Limited · Public-interest communications</span>
               <h3>Helping households sign up for electricity</h3>
-              <p>A 22-language communications campaign that contributed to 28.6 million household opt-ins.</p>
+              <p>Public-information communications supporting a 22-language campaign that contributed to 28.6 million household opt-ins.</p>
               <span class="go">Read the case study &rarr;</span>
             </div>
           </a>
@@ -191,7 +194,7 @@
       <div class="wrap alt-close-grid">
         <div>
           <p class="eyebrow" id="approach-title">What guides my work</p>
-          <p class="philosophy">I connect organizational goals with meaningful value for stakeholders through the stories we tell, the voices we include and the partnerships we build.</p>
+          <p class="philosophy">I bring stakeholder perspectives into communications strategy, tell stories that make organizational priorities relevant, and build partnerships around shared goals.</p>
         </div>
         <div class="alt-close-action">
           <p>Interested in working together?</p>
@@ -207,6 +210,6 @@
       <span class="foot-links"><a href="mailto:tanvisinghal.wrk@gmail.com">tanvisinghal.wrk@gmail.com</a><a href="https://www.linkedin.com/in/tanvisinghal" target="_blank" rel="noopener">LinkedIn &#8599;</a></span>
     </div>
   </footer>
-  <script src="js/site.js?v=20261125nav1"></script>
+  <script src="js/site.js?v=20261130portfolio1"></script>
 </body>
 </html>

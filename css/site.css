@@ -1002,3 +1002,7 @@ a.alt-project:hover h3,a.alt-project:focus-visible h3 { color:var(--link-hover);
 
 /* Newsreader is reserved for brand and editorial accents. */
 .alt-home .alt-hero h1 { font-family:var(--serif); }
+
+/* Short reader-facing case-study previews. */
+.case-editorial .case-preview,.alt-home .alt-project .case-preview { color:var(--muted);font-size:.875rem;line-height:1.5;font-weight:400;margin:.3rem 0 0; }
+.alt-home .alt-project .case-preview { margin:0; }

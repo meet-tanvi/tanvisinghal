@@ -949,20 +949,17 @@ a.writing-card:focus-visible {
 .work.work-landing .related { max-width: 48rem; }
 #events { scroll-margin-top: calc(var(--header) + 1.25rem); }
 
-/* Editorial expertise: three open pillars on a continuous luminous canvas. */
-.expertise-band { background:radial-gradient(ellipse at 105% -20%,rgba(42,126,218,.58),transparent 58%),linear-gradient(112deg,#10253f 0%,#14375b 65%,#174576 100%);color:#fff;padding-block:clamp(2.75rem,5vw,4.5rem); }
+/* Editorial expertise: open pillars on a solid navy canvas. */
+.expertise-band { background:#13293D;color:#fff;padding-block:clamp(2.75rem,5vw,4.5rem); }
 .expertise-band h2 { color:#fff;font-size:clamp(2rem,3.4vw,2.75rem); }
 .expertise-band h2::after { content:"";display:block;width:1.5rem;height:2px;background:#ef7383;margin-top:.65rem; }
 .expertise-groups { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(2.5rem,5.5vw,4.75rem);row-gap:2rem;margin-top:2.5rem; }
 .expertise-group { min-width:0;border-top:1px solid rgba(218,237,255,.30);padding-top:1.3rem; }
 .expertise-group h3 { font-family:var(--serif);font-size:clamp(1.48rem,2.1vw,1.85rem);font-weight:500;line-height:1.17;color:#fff;margin-bottom:1.15rem;min-height:2.4em;max-width:22ch;text-wrap:pretty; }
 .expertise-tiles { display:flex;flex-direction:column;gap:.15rem; }
-.expertise-tile { display:flex;align-items:center;gap:1rem;min-height:3rem;padding:.45rem 0;color:#e9f2fa;background:transparent;text-decoration:none;transition:color .18s,background-color .18s; }
-.expertise-tile .area-icon { display:none; }
+.expertise-tile { display:flex;align-items:center;min-height:3rem;padding:.45rem 0;color:#e9f2fa;background:transparent;text-decoration:none;transition:color .18s; }
 .expertise-tile strong { font-size:.94rem;line-height:1.5;flex:1;font-weight:400; }
-.expertise-arrow { color:#91d6ff;flex:none;font-size:1rem;transition:transform .18s,color .18s; }
-.expertise-tile:hover,.expertise-tile:focus-visible { color:#fff;background:rgba(255,255,255,.075); }
-.expertise-tile:hover .expertise-arrow,.expertise-tile:focus-visible .expertise-arrow { transform:translate(2px,-2px);color:#fff; }
+.expertise-tile:hover,.expertise-tile:focus-visible { color:#fff;text-decoration:underline;text-underline-offset:.25em; }
 .expertise-tile:focus-visible { outline:2px solid #a4e0ff;outline-offset:3px; }
 .side-group { margin-top:.95rem; }
 .side-group-title { font-weight:600;font-size:.76rem;line-height:1.4;color:var(--soft);margin:.55rem 0 .2rem; }

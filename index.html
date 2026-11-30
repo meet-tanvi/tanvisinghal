@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="css/site.css?v=20261130editorial6">
+  <link rel="stylesheet" href="css/site.css?v=20261130editorial7">
   <style>
     /* Homepage-specific styles, scoped to this page. */
     .alt-home .alt-hero { padding-block: clamp(3.4rem, 6vw, 6.2rem) clamp(3.4rem, 6vw, 5rem); }
@@ -32,17 +32,15 @@
     .alt-home .alt-section-heading h2::after { content: ""; display: block; width: 1.5rem; height: 2px; margin-top: .6rem; background: var(--signature-red); }
     .alt-home .alt-section-heading p { max-width: 33rem; margin-top: 0.45rem; color: var(--muted); font-size: 0.97rem; }
     .alt-home .alt-section-heading .textlink { font-size: 0.94rem; white-space: nowrap; }
-    .alt-home .alt-projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; }
-    .alt-home .alt-project { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); text-decoration: none; }
-    .alt-home .alt-project:hover { border-color: var(--accent); }
-    .alt-home .alt-project .visual { aspect-ratio: 16 / 10; overflow: hidden; background: var(--tint); }
-    .alt-home .alt-project img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; transition: transform .2s ease; }
-    .alt-home .alt-project:hover img { transform: scale(1.025); }
-    .alt-home .alt-project-content { display: flex; flex: 1; flex-direction: column; padding: 1.2rem 1.25rem 1.25rem; }
-    .alt-home .alt-project .meta { color: var(--soft); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.025em; }
-    .alt-home .alt-project h3 { margin-top: 0.4rem; font-size: 1.06rem; line-height: 1.4; }
-    .alt-home .alt-project p { margin-top: 0.45rem; color: var(--muted); font-size: 0.92rem; line-height: 1.55; }
-    .alt-home .alt-project .go { margin-top: auto; padding-top: 1rem; color: var(--accent); font-size: 0.87rem; font-weight: 600; }
+    .alt-home .alt-projects { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(1.15rem,2.4vw,2rem); }
+    .alt-home .alt-project { display:flex;flex-direction:column;min-width:0;text-decoration:none;color:var(--ink); }
+    .alt-home .alt-project .visual { aspect-ratio:16 / 9;overflow:hidden;background:var(--tint); }
+    .alt-home .alt-project img { width:100%;height:100%;object-fit:cover;object-position:center 25%;transition:transform .2s ease; }
+    .alt-home .alt-project:hover img { transform:scale(1.025); }
+    .alt-home .alt-project-content { display:flex;flex-direction:column;gap:.35rem;padding:.75rem 0 0; }
+    .alt-home .alt-project h3 { font-size:1rem;line-height:1.42;font-weight:600;color:var(--ink); }
+    .alt-home .alt-project .meta { color:var(--soft);font-size:.76rem;font-weight:400;line-height:1.45; }
+    .alt-home .alt-project:hover h3,.alt-home .alt-project:focus-visible h3 { color:var(--accent);text-decoration:underline;text-underline-offset:.2em; }
     .alt-home .alt-tinted { background: var(--tint); }
     /* Compact homepage navigation, placed immediately after the introduction. */
     .alt-home #expertise { padding-block: clamp(2rem, 3.6vw, 3rem); }
@@ -144,38 +142,42 @@
       <div class="wrap">
         <div class="alt-section-heading">
           <div>
-            <h2 id="selected-title">Selected work</h2>
-            <p>Three projects that illustrate my approach to strategy, storytelling and engagement in different settings.</p>
+            <h2 id="selected-title">Selected case studies</h2>
+            
           </div>
-          <a class="textlink" href="case-studies.html">Explore all case studies &rarr;</a>
+          <a class="textlink" href="case-studies.html">View all case studies &rarr;</a>
         </div>
         <div class="alt-projects">
           <a class="alt-project" href="case-tiff.html">
             <div class="visual"><img src="assets/cases/tiff-team.jpg" alt="Moonlite Labs team at TIFF: The Market" loading="lazy"></div>
             <div class="alt-project-content">
-              <span class="meta">Moonlite Labs · Integrated marketing</span>
               <h3>TIFF: The Market</h3>
-              <p>Research-led positioning, media engagement and a seven-day exhibition for filmmakers and industry audiences.</p>
-              <span class="go">Read the case study &rarr;</span>
+              <span class="meta">Moonlite Labs · Integrated marketing</span>
+              
+              
             </div>
           </a>
           <a class="alt-project" href="case-electrification.html">
             <div class="visual"><img src="assets/lives/p-02.jpg" alt="Page from the Lighting Lives publication about household electrification" loading="lazy"></div>
             <div class="alt-project-content">
-              <span class="meta">REC Limited · Public-interest communications</span>
               <h3>Helping households sign up for electricity</h3>
-              <p>Public-information communications supporting a 22-language campaign that contributed to 28.6 million household opt-ins.</p>
-              <span class="go">Read the case study &rarr;</span>
+              <span class="meta">REC Limited · Public-interest communications</span>
+              
+              
             </div>
           </a>
           <a class="alt-project" href="case-watts-up.html">
             <div class="visual"><img src="assets/cases/watts-up-covers.jpg" alt="Covers of Watts Up, REC's employee publication" loading="lazy"></div>
             <div class="alt-project-content">
-              <span class="meta">REC Limited · Internal communications</span>
               <h3>Creating <i>Watts Up</i></h3>
-              <p>Conceived and launched a multilingual employee publication that connected colleagues across offices and won two industry awards.</p>
-              <span class="go">Read the case study &rarr;</span>
+              <span class="meta">REC Limited · Internal communications</span>
+              
+              
             </div>
+          </a>
+          <a class="alt-project" href="case-website.html">
+            <div class="visual"><img src="assets/web/homepage.gif" alt="Moonlite Labs website relaunch" loading="lazy"></div>
+            <div class="alt-project-content"><h3>Website relaunch and audience experience</h3><span class="meta">Moonlite Labs · Brand &amp; digital communications</span></div>
           </a>
         </div>
       </div>

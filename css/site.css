@@ -958,7 +958,7 @@ a.writing-card:focus-visible {
 .expertise-group h3 { font-family:var(--sans);font-size:clamp(1.2rem,1.65vw,1.45rem);font-weight:500;line-height:1.17;color:#fff;margin-bottom:.65rem;min-height:2.4em;max-width:22ch;text-wrap:pretty; }
 .expertise-tiles { display:flex;flex-direction:column;gap:.05rem; }
 .expertise-tile { display:flex;align-items:center;min-height:2rem;padding:.2rem 0;color:#e9f2fa;background:transparent;text-decoration:none;transition:color .18s; }
-.expertise-tile strong { font-family:var(--serif);font-size:1rem;line-height:1.5;flex:1;font-weight:400; }
+.expertise-tile strong { font-family:var(--sans);font-size:1rem;line-height:1.5;flex:1;font-weight:400; }
 .expertise-tile:hover,.expertise-tile:focus-visible { color:#fff;text-decoration:none;text-underline-offset:.25em; }
 .expertise-tile:focus-visible { outline:2px solid #a4e0ff;outline-offset:3px; }
 .side-group { margin-top:.95rem; }

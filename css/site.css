@@ -1010,3 +1010,26 @@ a.alt-project:hover h3,a.alt-project:focus-visible h3 { color:var(--link-hover);
 .alt-home .alt-project .case-preview { margin:0; }
 
 .expertise-page{display:block;padding-block:2rem 4rem}.expertise-page .lede{background:none;border:0;padding:0;max-width:48rem}.expertise-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.expertise-tile{padding:1.5rem;border:1px solid var(--line);border-radius:var(--radius)}.event-hero{margin:1.75rem 0 2rem;max-width:54rem}.event-hero img{display:block;width:100%;max-height:28rem;object-fit:cover;border-radius:var(--radius)}.event-hero figcaption{font-size:.85rem;color:var(--muted);margin-top:.5rem}.event-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:54rem}@media(max-width:600px){.expertise-page{padding-block:1.25rem 2.5rem}.expertise-grid,.event-grid{grid-template-columns:1fr}.expertise-tile{padding:1.15rem}}
+
+
+/* Inner-page editorial palette: deep navy, white and restrained steel blue. */
+body:not(.alt-home) {
+ --paper:#ffffff; --surface:#ffffff; --tint:#edf3f7; --ink:#051c2c;
+ --muted:#354553; --soft:#566775; --line:#dbe4eb; --accent:#365d7b;
+ --band:#051c2c; --on-band:#ffffff; --on-band-muted:#d3e1eb;
+ --link-hover:#23455f; --signature-red:#547b98;
+}
+:root[data-theme="dark"] body:not(.alt-home) {
+ --paper:#101a24; --surface:#172531; --tint:#1a3042; --ink:#f3f7fa;
+ --muted:#c7d4df; --soft:#a8bbc9; --line:#32485a; --accent:#aac7dc;
+ --band:#051c2c; --on-band:#ffffff; --on-band-muted:#d3e1eb;
+ --link-hover:#d4e4f0; --signature-red:#aac7dc;
+}
+body:not(.alt-home) main:not(.website-case) .intro {border-bottom:0;background:var(--tint);}
+body:not(.alt-home) .fx {--warm:#aac7dc;}
+body:not(.alt-home) .fx-out-hero {background:#102f46!important;border-color:rgba(170,199,220,.28)!important;}
+body:not(.alt-home) .fx-spot .textlink,body:not(.alt-home) .fx-dark .textlink {color:#c7deed;}
+body:not(.alt-home) .fx-spot .textlink:hover,body:not(.alt-home) .fx-dark .textlink:hover {color:#ffffff;}
+body:not(.alt-home) .cs-enjoy figcaption {color:#aac7dc;}
+body:not(.alt-home) .site-foot a:hover,body:not(.alt-home) .site-foot a:focus-visible {color:#c7deed;}
+body:not(.alt-home) .site-foot a.btn:hover,body:not(.alt-home) .site-foot a.btn:focus-visible {color:#051c2c;}

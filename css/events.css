@@ -1,0 +1,28 @@
+
+/* Photo-led event portfolio: scoped to this page. */
+.events-showcase .intro {padding-block:2.5rem 1.8rem;}
+.events-showcase .event-intro {max-width:54rem;color:var(--muted);font-size:1.05rem;line-height:1.7;margin-top:1rem;}
+.events-content {padding-block:2rem 3.75rem;}
+.events-content>h2 {font-size:1.5rem;margin-bottom:1.4rem;}
+.events-editorial-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(1.5rem,4vw,3rem);row-gap:2.8rem;align-items:start;}
+.event-entry {min-width:0;border:0;background:none;}
+.event-cover {margin:0;background:var(--tint);aspect-ratio:16/9;overflow:hidden;}
+.event-cover a {display:block;width:100%;height:100%;}
+.event-cover img {width:100%;height:100%;object-fit:cover;object-position:center;transition:opacity .15s ease;}
+.event-cover a:hover img {opacity:.9;}
+.event-cover.event-fit img {object-fit:contain;}
+.event-copy {padding-top:.9rem;}
+.event-copy h3 {font-size:clamp(1.1rem,1.7vw,1.35rem);font-weight:600;line-height:1.35;letter-spacing:-.015em;}
+.event-meta {font-size:.8rem;color:var(--soft);margin-top:.25rem;line-height:1.5;}
+.event-desc {color:var(--muted);font-size:.95rem;line-height:1.65;margin-top:.5rem;max-width:38rem;}
+.event-links {font-size:.85rem;line-height:1.5;margin-top:.65rem;}
+.event-links a {font-weight:600;color:var(--accent);}
+.event-photos {margin-top:.65rem;}
+.event-photos summary {color:var(--accent);font-size:.85rem;font-weight:500;cursor:pointer;width:fit-content;min-height:2rem;line-height:2rem;}
+.event-photo-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin-top:.35rem;}
+.event-extra {margin:0;min-width:0;}
+.event-extra a {display:block;background:var(--tint);aspect-ratio:4/3;}
+.event-extra img {width:100%;height:100%;object-fit:contain;}
+.event-extra figcaption {color:var(--soft);font-size:.73rem;line-height:1.4;margin-top:.3rem;}
+.events-footer-links {border-top:1px solid var(--line);margin-top:3rem;padding-top:1.25rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.75rem;font-size:.9rem;}
+@media(max-width:700px){.events-showcase .intro{padding-block:1.6rem 1.25rem;}.events-showcase .event-intro{font-size:1rem;}.events-content{padding-block:1.5rem 2.5rem;}.events-editorial-grid{grid-template-columns:1fr;row-gap:2rem;}.event-copy{padding-top:.75rem;}.events-footer-links{margin-top:2rem;}}

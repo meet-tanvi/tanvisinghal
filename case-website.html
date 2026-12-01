@@ -11,17 +11,17 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="css/site.css?v=20261201steel">
+  <link rel="stylesheet" href="css/site.css?v=20261201teal">
   <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("tsPortfolioTheme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 <style>
-.website-case{--web-navy:#051c2c;--web-blue:#edf3f7;--web-warm:#f5f7f9;--web-white:#ffffff;--web-accent:#365d7b;--web-dark:#051c2c}
-:root[data-theme="dark"] .website-case{--web-navy:#051c2c;--web-blue:#1a3042;--web-warm:#172531;--web-white:#101a24;--web-accent:#aac7dc;--web-dark:#f3f7fa}
+.website-case{--web-navy:#051c2c;--web-blue:#dcece8;--web-warm:#f3f0ea;--web-white:#ffffff;--web-accent:#23675e;--web-dark:#051c2c;--web-hero:#16475c;--web-teal:#205b58}
+:root[data-theme="dark"] .website-case{--web-navy:#051c2c;--web-blue:#1b393b;--web-warm:#222d36;--web-white:#101a24;--web-accent:#a6d9ca;--web-dark:#f3f7fa;--web-hero:#16475c;--web-teal:#205b58}
 .website-case .wrap{max-width:85rem;padding-inline:clamp(1rem,3vw,2.25rem)}
-.website-case .intro{border:0;background:var(--web-navy);color:#f7f9fa;padding-block:clamp(2.5rem,4vw,4rem)}
+.website-case .intro{border:0;background:var(--web-hero);color:#f7f9fa;padding-block:clamp(2.5rem,4vw,4rem)}
 .website-case .intro h1{color:#f7f9fa;font-size:clamp(2.5rem,4.4vw,4rem);max-width:62rem}
-.website-case .intro h1::after{background:#aac7dc}
+.website-case .intro h1::after{background:#b7ddd5}
 .website-case .intro .crumb,.website-case .intro .cs-tags{color:#c1d4df}
-.website-case .intro .crumb a{color:#b9d2e3}
+.website-case .intro .crumb a{color:#b7ddd5}
 .website-case .website-lede{max-width:64rem;font-size:clamp(1.1rem,1.6vw,1.3rem);line-height:1.65;color:#e1e9ee;margin-top:1.35rem}
 .website-case .web-hero-image{margin:1.8rem 0 0;min-width:0}
 .website-case .web-hero-image img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 12px 35px #0004}
@@ -33,6 +33,12 @@
 .website-case .web-split h2{font-size:clamp(1.7rem,2.6vw,2.3rem)}
 .website-case .web-warm{background:var(--web-warm)}
 .website-case .web-blue{background:var(--web-blue)}
+.website-case #web-strategy{color:var(--web-dark)}
+.website-case .web-content-teal{background:var(--web-teal);color:#ffffff}
+.website-case .web-content-teal h2{color:#ffffff}
+.website-case .web-content-teal p{color:#e5f2ef}
+.website-case .web-content-teal a{color:#ffffff}
+.website-case .web-content-teal a:focus-visible{outline-color:#ffffff}
 .website-case .web-kicker{font:600 .8rem/1.4 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--web-accent);display:block;margin-bottom:.75rem}
 .website-case .web-goals{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(.9rem,2vw,1.75rem);margin:2.1rem 0;counter-reset:web-goal}
 .website-case .web-goals>div{counter-increment:web-goal;padding:.2rem 0 0;border:0;background:transparent}
@@ -54,14 +60,14 @@
 .website-case .web-note{font-size:.88rem!important;color:var(--soft);padding-block:1rem 2.25rem}
 .website-case .web-outcome{background:var(--web-navy);color:#f7f9fa}
 .website-case .web-outcome h2{color:#f7f9fa}
-.website-case .web-outcome .web-kicker{color:#b9d2e3}
+.website-case .web-outcome .web-kicker{color:#b7ddd5}
 .website-case .web-outcome p{color:#e1e9ee}
 .website-case .web-result{margin:2rem 0;display:grid;grid-template-columns:minmax(10rem,1fr) 2fr;gap:1.5rem;align-items:center;padding:1.75rem 0;background:transparent;border:0}
-.website-case .web-result b{font-size:clamp(4rem,8vw,6.5rem);font-weight:500;line-height:1;display:block;color:#b9d2e3}
+.website-case .web-result b{font-size:clamp(4rem,8vw,6.5rem);font-weight:500;line-height:1;display:block;color:#b7ddd5}
 .website-case .web-result span{display:block;color:#e1e9ee;margin-top:.6rem}
 .website-case .web-result p{margin:0;font-size:clamp(1.15rem,2vw,1.5rem);line-height:1.45}
 .website-case .web-outcome a.btn{background:#f7f9fa;color:#051c2c;border-color:#f7f9fa;margin-top:.9rem}
-.website-case .web-outcome a.btn:hover,.website-case .web-outcome a.btn:focus-visible{background:#b9d2e3;color:#051c2c;border-color:#b9d2e3}
+.website-case .web-outcome a.btn:hover,.website-case .web-outcome a.btn:focus-visible{background:#b7ddd5;color:#051c2c;border-color:#b7ddd5}
 .website-case .pager{margin-top:0;border:0;padding-block:2.5rem}
 @media(max-width:900px){.website-case .web-goals{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:700px){.website-case .web-split,.website-case .web-pair,.website-case .web-result{grid-template-columns:1fr}.website-case .web-goals{grid-template-columns:repeat(2,minmax(0,1fr))}.website-case .web-section{padding-block:2.5rem}.website-case .web-comparisons{padding:0}.website-case .web-result{gap:.75rem;padding:0}}
@@ -114,7 +120,7 @@
 <article class="web-change"><div class="wrap"><h3>Explain the product through a workflow</h3><p>The integrated workflow is an important part of the platform's value proposition, so product education needed to show how its capabilities work together. I structured the explanation around three stages, Generate, Refine and Publish, and used actual interface screenshots to help prospective users understand the creative process before signing up.</p><div class="web-pair"><figure><a href="assets/website/workflow-before.jpg" target="_blank" rel="noopener" aria-label="View full screenshot: Original workflow section featuring a list of creation capabilities"><img src="assets/website/workflow-before.jpg" loading="lazy" alt="Original workflow section featuring a list of creation capabilities" width="1600" height="770" decoding="async"></a><figcaption><strong>Before</strong> · Original workflow section featuring a list of creation capabilities</figcaption></figure><figure><a href="assets/website/workflow-after.jpg" target="_blank" rel="noopener" aria-label="View full screenshot: Redesigned workflow with three numbered steps and actual product screenshots"><img src="assets/website/workflow-after.jpg" loading="lazy" alt="Redesigned workflow with three numbered steps and actual product screenshots" width="1600" height="770" decoding="async"></a><figcaption><strong>After</strong> · Redesigned workflow with three numbered steps and actual product screenshots</figcaption></figure></div></div></article>
 <article class="web-change"><div class="wrap"><h3>Make use cases tangible</h3><p>Filmmakers, marketers and content creators evaluate creative tools in relation to different projects. To make the platform relevant to each audience, I organized the showcase around recognizable creative outputs such as films, commercials, social content and music videos. The examples help visitors visualize how the platform could support their own work.</p><div class="web-pair"><figure><a href="assets/website/showcase-before.jpg" target="_blank" rel="noopener" aria-label="View full screenshot: Original sample-video gallery"><img src="assets/website/showcase-before.jpg" loading="lazy" alt="Original sample-video gallery" width="1600" height="770" decoding="async"></a><figcaption><strong>Before</strong> · Original sample-video gallery</figcaption></figure><figure><a href="assets/website/showcase-after.jpg" target="_blank" rel="noopener" aria-label="View full screenshot: Redesigned cinematic showcase grouped by creative use case"><img src="assets/website/showcase-after.jpg" loading="lazy" alt="Redesigned cinematic showcase grouped by creative use case" width="1600" height="770" decoding="async"></a><figcaption><strong>After</strong> · Redesigned cinematic showcase grouped by creative use case</figcaption></figure></div></div></article>
 </section>
-<section class="web-section web-blue" aria-labelledby="web-growth"><div class="wrap"><h2 id="web-growth">Building an ongoing content and discovery ecosystem</h2>
+<section class="web-section web-content-teal" aria-labelledby="web-growth"><div class="wrap"><h2 id="web-growth">Building an ongoing content and discovery ecosystem</h2>
 <p>Creative tools are easier to evaluate when audiences can see how to achieve a specific result. Recognizing the value of practical examples, I conceived, proposed and implemented the Inspiration page as an ongoing resource featuring reusable prompts, creative examples and before-and-after editing scenarios. I continue to own its editorial direction. To complement this practical resource with deeper product education and industry commentary, I also established the company blog.</p>
 <p>As new capabilities were introduced, the website needed to support product adoption through timely education and visible entry points. For Team Accounts and MCP, I expanded the information architecture and developed explanatory resources, including a detailed article on using Moonlite Labs within Claude and ChatGPT. To make MCP more discoverable, I introduced a homepage announcement banner and added it to the primary navigation.</p><p>Recognizing that journalists have different information needs from prospective customers, I also built out the newsroom's press-release and media-resource sections to provide easier access to company background, executive biography and brand assets.</p>
 </div></section>

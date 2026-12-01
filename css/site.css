@@ -1033,3 +1033,27 @@ body:not(.alt-home) .fx-spot .textlink:hover,body:not(.alt-home) .fx-dark .textl
 body:not(.alt-home) .cs-enjoy figcaption {color:#aac7dc;}
 body:not(.alt-home) .site-foot a:hover,body:not(.alt-home) .site-foot a:focus-visible {color:#c7deed;}
 body:not(.alt-home) .site-foot a.btn:hover,body:not(.alt-home) .site-foot a.btn:focus-visible {color:#051c2c;}
+
+/* Complementary editorial colour blocks, reserved for inner-page content. */
+body:not(.alt-home) {
+ --section-teal:#dcece8;
+ --section-teal-deep:#205b58;
+ --section-ocean:#16475c;
+ --section-stone:#f3f0ea;
+ --section-green:#23675e;
+}
+:root[data-theme="dark"] body:not(.alt-home) {
+ --section-teal:#1b393b;
+ --section-teal-deep:#205b58;
+ --section-ocean:#16475c;
+ --section-stone:#222d36;
+ --section-green:#a6d9ca;
+}
+body:not(.alt-home) .fx-tint {background:var(--section-teal);}
+body:not(.alt-home) .fx-tint .fx-feature-label::before {background:var(--section-green);}
+body:not(.alt-home) .fx-spot {background:var(--section-teal-deep);color:#fff;}
+body:not(.alt-home) .fx-spot .fx-feature-body>p {color:#e1efec;}
+body:not(.alt-home) .fx-spot .fx-feature-label::before {background:#b7ddd5;}
+body:not(.alt-home) .fx-spot a.textlink {color:#d8f3eb;}
+body:not(.alt-home) .fx-spot a.textlink:hover,body:not(.alt-home) .fx-spot a.textlink:focus-visible {color:#fff;}
+body:not(.alt-home) .fx-dark .fx-out-hero {background:#16475c!important;border-color:#ffffff30!important;}

@@ -17,6 +17,10 @@
 .event-desc {color:var(--muted);font-size:.95rem;line-height:1.65;margin-top:.5rem;max-width:38rem;}
 .event-links {font-size:.85rem;line-height:1.5;margin-top:.65rem;}
 .event-links a {font-weight:600;color:var(--accent);}
+.event-case-link {margin-top:1rem;margin-bottom:.5rem;}
+.event-case-link a.btn {color:var(--paper);gap:.65rem;}
+.event-case-link a.btn:hover,.event-case-link a.btn:focus-visible {background:var(--accent);border-color:var(--accent);color:var(--paper);}
+.event-case-link a.btn:focus-visible {outline:2px solid var(--accent);outline-offset:3px;}
 .event-photos {margin-top:.65rem;}
 .event-photos summary {color:var(--accent);font-size:.85rem;font-weight:500;cursor:pointer;width:fit-content;min-height:2rem;line-height:2rem;}
 .event-photo-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin-top:.35rem;}

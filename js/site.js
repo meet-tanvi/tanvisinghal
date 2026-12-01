@@ -15,7 +15,7 @@
     };
     menuBtn.addEventListener('click', function () { setMenu(!siteNav.classList.contains('open')); });
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && siteNav.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
+      if (e.key === 'Escape' && siteNav.classList.contains('open') && !siteNav.querySelector('.work-menu-toggle[aria-expanded="true"]')) { setMenu(false); menuBtn.focus(); }
     });
     document.addEventListener('click', function (e) {
       if (!siteNav.contains(e.target) && !menuBtn.contains(e.target)) { setMenu(false); }
@@ -195,8 +195,8 @@
 
 /* Separate case study navigation. */
 (function(){var nav=document.querySelector('.site-nav');if(!nav)return;var work=nav.querySelector('a[href="work.html"]');if(!work||nav.querySelector('a[href="case-studies.html"]'))return;var a=document.createElement('a');a.href='case-studies.html';a.textContent='Case Studies';if(/\/case-[^/]+\.html$/.test(location.pathname)){work.removeAttribute('aria-current');a.setAttribute('aria-current','page');}work.after(a);})();
-/* Shared Work dropdown: preserves the ordinary Work link if JavaScript is unavailable.
-   A separate disclosure button expands category links on desktop and mobile. */
+/* Shared Work dropdown: the Work label and chevron form one disclosure button.
+   Only the dropdown links navigate; the original link remains a no-script fallback. */
 (function () {
   'use strict';
   if (!document.querySelector('link[href*="css/site.css"]')) return;
@@ -256,14 +256,16 @@
   var holder = document.createElement('div');
   holder.className = 'work-menu';
   link.parentNode.insertBefore(holder, link);
-  holder.appendChild(link);
+  var active = link.getAttribute('aria-current') === 'page';
+  link.remove();
   var toggle = document.createElement('button');
   toggle.type = 'button';
   toggle.className = 'work-menu-toggle';
-  toggle.setAttribute('aria-label', 'Browse work by area');
+  if (active) toggle.classList.add('work-menu-current');
+  toggle.setAttribute('aria-label', 'Work');
   toggle.setAttribute('aria-expanded', 'false');
   toggle.setAttribute('aria-controls', 'work-menu-panel');
-  toggle.innerHTML = '<span class="work-menu-chevron" aria-hidden="true"></span>';
+  toggle.innerHTML = '<span>Work</span><span class="work-menu-chevron" aria-hidden="true"></span>';
   holder.appendChild(toggle);
 
   var panel = document.createElement('div');
@@ -277,7 +279,7 @@
     a.textContent = item[0];
     if (index === 0) a.className = 'work-menu-all';
     var currentPath = location.pathname.split('/').pop() || 'index.html';
-    if (index > 0 && item[1].indexOf('#') === -1 && currentPath === item[1]) {
+    if (item[1].indexOf('#') === -1 && currentPath === item[1]) {
       a.setAttribute('aria-current', 'page');
     }
     panel.appendChild(a);

@@ -40,11 +40,14 @@
 .website-case .web-content-teal a{color:#ffffff}
 .website-case .web-content-teal a:focus-visible{outline-color:#ffffff}
 .website-case .web-kicker{font:600 .8rem/1.4 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--web-accent);display:block;margin-bottom:.75rem}
-.website-case .web-goals{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(.9rem,2vw,1.75rem);margin:2.1rem 0;counter-reset:web-goal}
-.website-case .web-goals>div{counter-increment:web-goal;padding:.2rem 0 0;border:0;background:transparent}
-.website-case .web-goals>div::before{content:"0" counter(web-goal);font-size:2.2rem;line-height:1.2;color:var(--web-accent);font-weight:500;display:block;margin-bottom:.75rem}
-.website-case .web-goals h3{font-size:1.1rem;margin-bottom:.5rem;color:var(--web-dark)}
-.website-case .web-goals p{font-size:1rem;margin:0;line-height:1.6}
+.website-case .web-framework{margin:2.5rem 0;padding:clamp(1.25rem,2.6vw,2.25rem);background:var(--web-hero);color:#fff;border-radius:4px}
+.website-case #web-framework-heading{color:#fff;font-size:clamp(1.35rem,2.4vw,1.9rem);line-height:1.3;font-weight:500;max-width:48rem;margin:0 0 1.5rem}
+.website-case .web-goals{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:#ffffff30}
+.website-case .web-goals>div{padding:1.25rem clamp(.75rem,1.5vw,1.25rem);background:var(--web-hero);min-width:0}
+.website-case .web-goal-icon{width:2.5rem;height:2.5rem;color:#b7ddd5;margin-bottom:1rem;display:block}
+.website-case .web-goals h4{font-family:var(--sans);font-size:1.08rem;line-height:1.35;font-weight:600;margin:0 0 .55rem;color:#fff}
+.website-case .web-goals p{font-size:.95rem;margin:0;line-height:1.6;color:#e5f0f2}
+@media(min-width:901px){.website-case .web-goals>div:first-child{padding-left:0}.website-case .web-goals>div:last-child{padding-right:0}}
 .website-case .web-comparisons{padding:0}
 .website-case .web-compare-intro{padding-block:clamp(2.7rem,4vw,3.8rem) 1.2rem}
 .website-case .web-change{padding-block:clamp(2.3rem,4vw,3.75rem);border:0;background:var(--web-white)}
@@ -105,13 +108,15 @@
 </div></div></section>
 <section class="web-section web-blue" aria-labelledby="web-strategy"><div class="wrap"><h2 id="web-strategy">Strategy and approach</h2>
 <p>The website needed to distinguish Moonlite Labs in a crowded creative AI market while communicating an increasingly broad set of capabilities. I studied competing platforms to understand how they presented their value propositions, organized product information and addressed creator needs. Those insights informed the site's positioning and content architecture, with original messaging specific to Moonlite Labs.</p><p>To establish consistency across the website and future communications, I defined the brand voice, messaging, visual standards and accessibility considerations before developing page layouts. A shift towards speaking directly to creators helped frame the platform around what audiences could accomplish. With these foundations in place, I developed a multi-page prototype to translate the strategy into visitor journeys and guide implementation.</p>
-<p>For the website to support business growth, visitors first needed to discover it, understand the platform, see its relevance to their work and know what action to take. I used five complementary objectives to guide decisions about content and layout.</p>
+<div class="web-framework" role="group" aria-labelledby="web-framework-heading">
+<h3 id="web-framework-heading">Five strategic objectives guiding the website relaunch</h3>
 <div class="web-goals">
-<div><h3>Search discoverability</h3><p>Organize content around relevant queries, descriptive headings and page metadata.</p></div>
-<div><h3>AI discoverability</h3><p>Use clear definitions, explanatory content and structured data to make information easier to interpret.</p></div>
-<div><h3>Brand credibility</h3><p>Communicate product capabilities through specific examples, consistent messaging and relevant evidence.</p></div>
-<div><h3>Audience experience</h3><p>Give visitors clear pathways to product education, pricing, inspiration and support.</p></div>
-<div><h3>Conversion</h3><p>Align page content and calls to action with the sign-up journey.</p></div>
+<div><svg class="web-goal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><h4>Search discoverability</h4><p>Help relevant audiences find Moonlite Labs through search, using query-led content and descriptive metadata.</p></div>
+<div><svg class="web-goal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="2.5"/><circle cx="12" cy="3" r="1.5"/><circle cx="3" cy="17" r="1.5"/><circle cx="21" cy="17" r="1.5"/><path d="M12 4.5v5m-2 4-5.7 3m9.7-3 5.7 3"/></svg><h4>AI discoverability</h4><p>Make the platform easier for AI-powered search and answer engines to understand through clear content and structured data.</p></div>
+<div><svg class="web-goal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 20 6v5c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><h4>Brand credibility</h4><p>Build trust through consistent positioning, specific product examples and relevant evidence.</p></div>
+<div><svg class="web-goal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="6" r="3"/><path d="M2 17v-2a6 6 0 0 1 12 0v2M17 8h5m-2-2 2 2-2 2m-3 5h5m-2-2 2 2-2 2"/></svg><h4>Audience experience</h4><p>Help different audiences find the information and resources relevant to their needs.</p></div>
+<div><svg class="web-goal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="m12 12 8-8m-4 0h4v4"/></svg><h4>Conversion</h4><p>Help visitors move from interest to sign-up through clear messaging and calls to action.</p></div>
+</div>
 </div>
 <p>Discoverability depends in part on how information is written and organized, so search engine optimization (SEO) and answer engine optimization (AEO) informed content development from the outset, including headings, metadata and structured data. The visual approach also had to balance cinematic impact with page performance, which informed the selection and optimization of video and image assets.</p>
 </div></section>

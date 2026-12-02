@@ -120,6 +120,10 @@
 .website-case .web-editorial-screen img{display:block;width:100%;height:auto;border-radius:2px;cursor:default}
 .website-case .web-pair img{border-radius:0;box-shadow:none;cursor:default;aspect-ratio:auto;object-fit:contain;display:block;width:100%;height:auto}
 .website-case .web-pair figure{align-self:start}
+/* Give the redesigned site a larger editorial canvas while preserving complete screenshots. */
+@media(min-width:701px){.website-case .web-pair{grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:start;gap:clamp(1rem,2.4vw,2rem)}}
+.website-case .web-pair img{max-width:100%;height:auto;object-fit:contain;cursor:default}
+
 @media(min-width:981px){.website-case .web-hero-grid{grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr)}.website-case .web-hero{--hero-overlap:clamp(2.5rem,4vw,3.5rem)}.website-case .web-hero-next{padding-top:clamp(5rem,7vw,7rem)}}
 @media(max-width:980px){.website-case .web-hero-grid .web-hero-image{padding:0;margin-top:.75rem}}
 </style>

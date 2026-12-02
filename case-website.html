@@ -86,46 +86,24 @@
 .website-case .web-outcomes-list p{margin:0;color:#e1e9ee;line-height:1.65}
 @media(max-width:700px){.website-case .web-outcomes-list{grid-template-columns:1fr;gap:1.3rem}}
 
-/* Editorial hero: the monitor spans the boundary between the banner and opportunity. */
-.website-case .web-hero{--hero-bottom:clamp(2.75rem,4vw,4rem);--hero-overlap:clamp(2.4rem,4vw,3.6rem);padding-bottom:var(--hero-bottom);position:relative;z-index:1;overflow:visible}
-.website-case .web-hero-grid{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);column-gap:clamp(1.8rem,3.5vw,3.5rem);row-gap:1.35rem;align-items:end}
-.website-case .web-hero-grid>.crumb{grid-column:1/-1;margin:0}
-.website-case .web-hero-copy{min-width:0;padding-bottom:.25rem}
-.website-case .web-hero-copy h1{font-size:clamp(2.25rem,3.5vw,3.4rem);line-height:1.12;text-wrap:normal}
-.website-case .web-hero-copy .website-lede{font-size:clamp(1rem,1.2vw,1.12rem);line-height:1.65}
-.website-case .web-hero-grid .web-hero-image{width:100%;margin:0 0 calc(-1 * (var(--hero-bottom) + var(--hero-overlap)));padding:0 0 .3rem;align-self:end;z-index:2}
-.website-case .web-hero-grid .web-hero-image::before{inset:-10% 0 -5%;background:radial-gradient(ellipse at 50% 52%,rgba(183,221,213,.18),transparent 70%)}
-
-.website-case .web-hero-next{padding-top:clamp(5rem,7vw,7rem)}
-@media(max-width:980px){
- .website-case .web-hero{--hero-bottom:2.5rem;--hero-overlap:1.7rem}
- .website-case .web-hero-grid{grid-template-columns:minmax(0,1fr);row-gap:1.5rem}
- .website-case .web-hero-copy h1{max-width:46rem;font-size:clamp(2.15rem,5vw,3.25rem)}
- .website-case .web-hero-copy .website-lede{max-width:46rem}
- .website-case .web-hero-grid .web-hero-image{width:min(100%,43rem);justify-self:center;margin-top:.75rem}
- .website-case .web-hero-next{padding-top:4.2rem}
-}
-@media(max-width:480px){
- .website-case .web-hero{--hero-bottom:2rem;--hero-overlap:1.25rem}
- .website-case .web-hero-grid{row-gap:1rem}
- .website-case .web-hero-next{padding-top:3.4rem}
-}
-
-
-
-/* Minimal editorial image treatment. No device illustration or interactive affordances. */
-.website-case .web-hero-grid .web-hero-image{padding:0;isolation:auto}
+/* Compact editorial hero with a static, unframed visual. */
+.website-case .web-hero{--hero-overlap:1.5rem;position:relative;z-index:1;overflow:visible;padding-block:clamp(1.6rem,2.8vw,2.6rem)}
+.website-case .web-hero-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:.9rem clamp(1.5rem,3vw,3rem);align-items:center}
+.website-case .web-hero-grid>.crumb{grid-column:1/-1;margin:0;font-size:.84rem}
+.website-case .web-hero-copy{min-width:0}
+.website-case .web-hero-copy h1{font-size:clamp(1.95rem,2.8vw,2.85rem);line-height:1.16;max-width:none;text-wrap:wrap}
+.website-case .web-hero-copy h1::after{margin-block:.75rem .6rem;width:2.5rem}
+.website-case .web-hero-copy .cs-tags{font-size:.83rem;line-height:1.45;margin-top:.55rem}
+.website-case .web-hero-copy .website-lede{max-width:none;font-size:clamp(1rem,1.15vw,1.1rem);line-height:1.55;margin-top:.85rem}
+.website-case .web-hero-grid .web-hero-image{width:100%;margin:0 0 calc(-1 * (clamp(1.6rem,2.8vw,2.6rem) + var(--hero-overlap)));padding:0;align-self:end;z-index:2;isolation:auto}
 .website-case .web-hero-grid .web-hero-image::before{display:none}
-.website-case .web-editorial-screen{padding:clamp(.28rem,.58vw,.48rem);background:#19252d;border-radius:clamp(.35rem,.65vw,.55rem);box-shadow:0 16px 32px rgba(5,28,44,.19),0 2px 6px rgba(5,28,44,.10)}
-.website-case .web-editorial-screen img{display:block;width:100%;height:auto;border-radius:2px;cursor:default}
+.website-case .web-hero-image img{display:block;width:100%;height:auto;border:0;border-radius:0;box-shadow:none;cursor:default}
+.website-case .web-hero-next{padding-top:clamp(3.3rem,4.5vw,4.5rem)}
+@media(max-width:850px){.website-case .web-hero{--hero-overlap:1rem;padding-block:1.75rem}.website-case .web-hero-grid{grid-template-columns:minmax(0,1fr);gap:1rem}.website-case .web-hero-copy h1{font-size:clamp(1.8rem,4.8vw,2.5rem)}.website-case .web-hero-grid .web-hero-image{width:min(100%,36rem);justify-self:end;margin:0 0 -2.75rem}.website-case .web-hero-next{padding-top:3rem}}
+/* Static comparison images; the redesigned site has more space for legibility. */
 .website-case .web-pair img{border-radius:0;box-shadow:none;cursor:default;aspect-ratio:auto;object-fit:contain;display:block;width:100%;height:auto}
 .website-case .web-pair figure{align-self:start}
-/* Give the redesigned site a larger editorial canvas while preserving complete screenshots. */
 @media(min-width:701px){.website-case .web-pair{grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:start;gap:clamp(1rem,2.4vw,2rem)}}
-.website-case .web-pair img{max-width:100%;height:auto;object-fit:contain;cursor:default}
-
-@media(min-width:981px){.website-case .web-hero-grid{grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr)}.website-case .web-hero{--hero-overlap:clamp(2.5rem,4vw,3.5rem)}.website-case .web-hero-next{padding-top:clamp(5rem,7vw,7rem)}}
-@media(max-width:980px){.website-case .web-hero-grid .web-hero-image{padding:0;margin-top:.75rem}}
 </style>
 </head>
 <body>
@@ -150,8 +128,10 @@
   <main id="main" class="website-case">
 <div class="intro web-hero"><div class="wrap web-hero-grid">
 <p class="crumb"><a href="case-studies.html">Case studies</a> <span aria-hidden="true">/</span> Website relaunch</p>
-<div class="web-hero-copy"><h1>Transforming Moonlite Labs' website into a strategic marketing and communications channel</h1>
-<p class="cs-tags">Moonlite Labs &middot; Brand positioning, content strategy, audience development &middot; July 2026 relaunch and ongoing development</p><p class="website-lede">As Moonlite Labs evolved into an integrated creative AI workspace, I saw an opportunity to develop its website into a channel for brand positioning, organic discovery, product education and audience engagement. I led the brand and content strategy for the relaunch, drawing on competitive research, audience needs and business objectives.</p></div><figure class="web-hero-image"><div class="web-editorial-screen"><img src="assets/website/home-after.jpg?v=20261201close" alt="Moonlite Labs redesigned homepage with its cinematic creative workspace positioning" width="1697" height="862" fetchpriority="high"></div></figure></div></div>
+<div class="web-hero-copy"><h1>Transforming Moonlite Labs' website into a strategic marketing channel</h1>
+<p class="cs-tags">Brand positioning &middot; Content strategy &middot; Audience development</p>
+<p class="website-lede">I led the brand and content strategy for the July 2026 relaunch, using competitive research and audience insights to develop the website as a channel for discovery, product education and engagement.</p></div>
+<figure class="web-hero-image"><img src="assets/website/home-after.jpg?v=20261201close" alt="Moonlite Labs redesigned homepage with its cinematic creative workspace positioning" width="1697" height="862" fetchpriority="high"></figure></div></div>
 
 <section class="web-section web-warm web-hero-next" aria-labelledby="web-challenge"><div class="wrap web-split"><div><h2 id="web-challenge">The opportunity</h2>
 <p>As the platform evolved, the website needed to communicate its expanding creative capabilities to filmmakers, agencies, brands and other professional users. The original launch site introduced the brand with a broad slogan and provided product information, examples and supporting pages. The next stage was to articulate the company's values and competitive positioning, communicate the benefits of an integrated workspace and give creators reasons to engage with the brand beyond their initial product evaluation.</p>

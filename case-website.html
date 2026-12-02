@@ -23,9 +23,17 @@
 .website-case .intro .crumb,.website-case .intro .cs-tags{color:#c1d4df}
 .website-case .intro .crumb a{color:#b7ddd5}
 .website-case .website-lede{max-width:64rem;font-size:clamp(1.1rem,1.6vw,1.3rem);line-height:1.65;color:#e1e9ee;margin-top:1.35rem}
-.website-case .web-hero-image{margin:1.8rem 0 0;min-width:0}
-.website-case .web-hero-image img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 12px 35px #0004}
-.website-case .web-hero-image figcaption{color:#c1d4df;font-size:.85rem;margin-top:.6rem}
+.website-case .web-hero-image{position:relative;isolation:isolate;margin:clamp(2rem,4vw,3.5rem) auto 0;width:min(100%,70rem);min-width:0;padding:0 clamp(.2rem,1.6vw,1.4rem) .3rem}
+.website-case .web-hero-image::before{content:"";position:absolute;z-index:-1;inset:4% -8% 0;background:radial-gradient(ellipse at 50% 52%,rgba(183,221,213,.18),transparent 69%);pointer-events:none}
+.website-case .web-monitor{position:relative;padding:clamp(.35rem,.85vw,.7rem) clamp(.35rem,.85vw,.7rem) 0;background:linear-gradient(145deg,#58616b 0%,#303b44 24%,#18222a 80%);border:1px solid #8b949d80;border-radius:clamp(.5rem,1.25vw,1rem);overflow:hidden;box-shadow:0 20px 48px #07182266,0 3px 8px #07182255}
+.website-case .web-monitor-display{overflow:hidden;background:#07090b;border-radius:clamp(.15rem,.4vw,.35rem);border:1px solid #10171d}
+.website-case .web-monitor-display img{display:block;width:100%;height:auto;border:0;border-radius:0;box-shadow:none}
+.website-case .web-monitor-chin{height:clamp(.65rem,1.55vw,1.25rem);position:relative}
+.website-case .web-monitor-chin::after{content:"";position:absolute;width:clamp(.16rem,.3vw,.24rem);height:clamp(.16rem,.3vw,.24rem);border-radius:50%;background:#b7ddd5;opacity:.7;right:.55rem;top:50%;transform:translateY(-50%)}
+.website-case .web-monitor-stand{position:relative;display:flex;flex-direction:column;align-items:center}
+.website-case .web-monitor-neck{height:clamp(1.2rem,4.3vw,3.25rem);width:13%;background:linear-gradient(90deg,#67717a,#a7b0b6 42%,#77838c);clip-path:polygon(22% 0,78% 0,90% 100%,10% 100%);box-shadow:inset 0 12px 10px -8px #101b25a0}
+.website-case .web-monitor-foot{width:30%;height:clamp(.35rem,.85vw,.65rem);border-radius:50% 50% 20% 20% / 55% 55% 30% 30%;background:linear-gradient(#a9b2b8,#707d87 65%,#4a5964);box-shadow:0 5px 12px #061b2a66}
+@media(max-width:600px){.website-case .web-hero-image{margin-top:1.8rem}.website-case .web-hero-image::before{inset:5% 0 0}}
 .website-case .web-section{padding-block:clamp(2.6rem,4vw,4.5rem);border:0}
 .website-case .web-section h2{font-size:clamp(1.9rem,3vw,2.75rem);margin:0 0 1.05rem;line-height:1.18;color:var(--web-dark)}
 .website-case .web-section p{max-width:65rem;font-size:1.06rem;line-height:1.75;color:var(--muted);margin:.75rem 0}
@@ -104,7 +112,7 @@
 <div class="intro"><div class="wrap">
 <p class="crumb"><a href="case-studies.html">Case studies</a> <span aria-hidden="true">/</span> Website relaunch</p>
 <h1>Transforming Moonlite Labs' website into a strategic marketing and communications channel</h1>
-<p class="cs-tags">Moonlite Labs &middot; Brand positioning, content strategy, audience development &middot; July 2026 relaunch and ongoing development</p><p class="website-lede">As Moonlite Labs evolved into an integrated creative AI workspace, I saw an opportunity to develop its website into a channel for brand positioning, organic discovery, product education and audience engagement. I led the brand and content strategy for the relaunch, drawing on competitive research, audience needs and business objectives.</p><figure class="web-hero-image"><img src="assets/website/home-after.jpg?v=20261201close" alt="Moonlite Labs redesigned homepage with its cinematic creative workspace positioning" width="1697" height="862" fetchpriority="high"></figure></div></div>
+<p class="cs-tags">Moonlite Labs &middot; Brand positioning, content strategy, audience development &middot; July 2026 relaunch and ongoing development</p><p class="website-lede">As Moonlite Labs evolved into an integrated creative AI workspace, I saw an opportunity to develop its website into a channel for brand positioning, organic discovery, product education and audience engagement. I led the brand and content strategy for the relaunch, drawing on competitive research, audience needs and business objectives.</p><figure class="web-hero-image"><div class="web-monitor"><div class="web-monitor-display"><img src="assets/website/home-after.jpg?v=20261201close" alt="Moonlite Labs redesigned homepage with its cinematic creative workspace positioning" width="1697" height="862" fetchpriority="high"></div><div class="web-monitor-chin" aria-hidden="true"></div></div><div class="web-monitor-stand" aria-hidden="true"><div class="web-monitor-neck"></div><div class="web-monitor-foot"></div></div></figure></div></div>
 
 <section class="web-section web-warm" aria-labelledby="web-challenge"><div class="wrap web-split"><div><h2 id="web-challenge">The opportunity</h2>
 <p>As the platform evolved, the website needed to communicate its expanding creative capabilities to filmmakers, agencies, brands and other professional users. The original launch site introduced the brand with a broad slogan and provided product information, examples and supporting pages. The next stage was to articulate the company's values and competitive positioning, communicate the benefits of an integrated workspace and give creators reasons to engage with the brand beyond their initial product evaluation.</p>

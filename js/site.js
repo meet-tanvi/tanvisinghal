@@ -73,7 +73,7 @@
     res: { prefix: '/assets/press/res-', total: 1, title: 'Press release, Annual financial results FY21' },
     gb: { prefix: '/assets/press/gb-', total: 2, title: 'Press release, Inaugural Euro-Yen green bond' },
     growth: { prefix: '/assets/ads/growth-', total: 1, title: "REC: Energizing India's Growth Story" },
-    cmd: { prefix: '/assets/ads/cmd-', total: 1, title: "Chairman's message to shareholders" },
+    cmd: { prefix: '/assets/ads/cmd-', total: 1, title: "Chairperson's message to shareholders" },
     fortune: { prefix: '/assets/ads/fortune-', total: 1, title: 'Funding a Powerful Future' },
     smart: { prefix: '/assets/ads/smart-', total: 2, title: 'Smart metering campaign' }
   };

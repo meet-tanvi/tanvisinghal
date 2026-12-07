@@ -7,13 +7,71 @@
   <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
   <title>Executive communications and thought leadership | Tanvi Singhal</title>
-  <meta name="description" content="Work samples by Tanvi Singhal in executive communications and thought leadership.">
+  <meta name="description" content="Tanvi Singhal’s executive communications portfolio: strategic counsel, executive positioning, leadership storytelling, media relations and selected writing.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="/css/site.css?v=20261130type1">
   <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("tsPortfolioTheme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
   <link rel="canonical" href="https://tanvisinghal.com/work/executive-communications/">
+<style>
+.executive-page { --ex-gap:clamp(1.3rem,3.5vw,3.2rem); }
+.executive-page .ex-hero { padding-block:clamp(2.5rem,5vw,4.25rem) clamp(2rem,4vw,3rem); }
+.executive-page .ex-hero h1 { max-width:25ch; margin-top:.4rem; }
+.executive-page .ex-deck { max-width:49rem; font-size:clamp(1.08rem,1.6vw,1.28rem); line-height:1.55; color:var(--ink); margin-top:1.1rem; }
+.executive-page .ex-intro { max-width:54rem; font-size:.98rem; color:var(--muted); margin-top:.7rem; line-height:1.65; }
+.executive-page .ex-jumps { display:flex; flex-wrap:wrap; gap:.45rem 1.55rem; margin-top:1.4rem; }
+.executive-page .ex-jumps a { color:var(--accent); font-size:.86rem; font-weight:600; text-underline-offset:.22em; }
+.executive-page .ex-section { padding-block:clamp(2.1rem,4vw,3.4rem); border-top:1px solid var(--line); }
+.executive-page .ex-head { margin-bottom:1.4rem; }
+.executive-page h2 { font-size:clamp(1.5rem,2.65vw,2rem); }
+.executive-page .ex-head h2::after { content:""; display:block; width:1.5rem; height:2px; margin-top:.6rem; background:var(--signature-red,var(--accent)); }
+.executive-page .ex-head p { max-width:55rem; color:var(--muted); font-size:.93rem; margin-top:.75rem; }
+.executive-page .ex-principles { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.85rem; }
+.executive-page .ex-principle { padding:1.15rem; min-width:0; border:1px solid var(--line); background:var(--surface); border-radius:8px; }
+.executive-page .ex-icon { display:block; width:1.75rem; height:1.75rem; margin-bottom:.75rem; color:var(--accent); }
+.executive-page .ex-principle h3 { font-size:1rem; margin-bottom:.35rem; }
+.executive-page .ex-principle p { color:var(--muted); font-size:.88rem; line-height:1.55; }
+.executive-page .ex-capabilities { background:var(--tint); }
+.executive-page .ex-discipline-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0 1.6rem; }
+.executive-page .ex-discipline { min-width:0; padding:1rem .15rem 1.1rem; border-top:1px solid var(--line); }
+.executive-page .ex-discipline h3 { font-size:1rem; display:flex; gap:.6rem; align-items:center; }
+.executive-page .ex-discipline h3 svg { width:1.3rem;height:1.3rem; flex:none; color:var(--accent); margin-bottom:0; }
+.executive-page .ex-discipline p { color:var(--muted); font-size:.88rem; line-height:1.55; margin-top:.5rem; }
+.executive-page .ex-discipline .ex-formats { color:var(--ink); font-size:.85rem; line-height:1.55; margin-top:.55rem; }
+.executive-page .ex-feature { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.18fr); gap:var(--ex-gap); align-items:center; padding-block:clamp(1.5rem,3.4vw,2.7rem); border-top:1px solid var(--line); }
+.executive-page .ex-feature.reverse .ex-visual { order:2; }
+.executive-page .ex-visual { min-width:0; }
+.executive-page .ex-photo { display:block; aspect-ratio:16/10; overflow:hidden; border:1px solid var(--line); border-radius:8px; background:var(--tint); }
+.executive-page .ex-photo img { width:100%;height:100%;object-fit:cover;object-position:center; }
+.executive-page .ex-photo.document img { object-fit:contain; padding:.65rem; }
+.executive-page figcaption { margin-top:.45rem; color:var(--soft); font-size:.78rem; line-height:1.45; }
+.executive-page .ex-kicker { color:var(--accent); font-size:.76rem; font-weight:600; letter-spacing:.045em; line-height:1.45; text-transform:uppercase; }
+.executive-page .ex-feature h3 { font-family:var(--serif); font-weight:500; font-size:clamp(1.45rem,2.6vw,2rem); line-height:1.2; margin-top:.45rem; }
+.executive-page .ex-feature .ex-description { color:var(--muted); font-size:.96rem; line-height:1.65; margin-top:.7rem; }
+.executive-page .ex-feature .ex-detail { color:var(--muted); font-size:.9rem; line-height:1.55; margin-top:.6rem; }
+.executive-page .ex-feature .ex-detail strong { color:var(--ink); }
+.executive-page .ex-links { display:flex; flex-wrap:wrap; gap:.5rem 1.15rem; margin-top:.95rem; }
+.executive-page .ex-links a { color:var(--accent); font-size:.87rem; font-weight:600; text-decoration:underline; text-underline-offset:.2em; }
+.executive-page .ex-video-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.45rem; }
+.executive-page .ex-video-grid a { display:block; min-width:0; text-decoration:none; }
+.executive-page .ex-video-grid img { width:100%; aspect-ratio:4/5; object-fit:contain; background:var(--tint); border:1px solid var(--line); border-radius:5px; }
+.executive-page .ex-video-grid span { display:block; font-size:.74rem; color:var(--muted); line-height:1.3; margin-top:.4rem; }
+.executive-page .ex-video-grid a:hover span { color:var(--accent); text-decoration:underline; }
+.executive-page .ex-index { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--ex-gap); }
+.executive-page .ex-index h3 { margin-bottom:.65rem; font-size:1rem; }
+.executive-page .ex-index li { border-top:1px solid var(--line); }
+.executive-page .ex-index a { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:.15rem .5rem; padding:.72rem 0; text-decoration:none; }
+.executive-page .ex-index a strong { font-size:.94rem; font-weight:600; line-height:1.4; }
+.executive-page .ex-index a small { grid-column:1; font-size:.8rem; color:var(--muted); line-height:1.4; }
+.executive-page .ex-index a i { grid-column:2;grid-row:1/span 2; align-self:center; color:var(--accent); font-style:normal; }
+.executive-page .ex-index a:hover strong { color:var(--accent); text-decoration:underline; }
+.executive-page .ex-related { display:flex;flex-wrap:wrap;gap:.75rem 1.6rem; }
+.executive-page .ex-related a { font-size:.9rem; }
+@media(max-width:850px){.executive-page .ex-principles {grid-template-columns:repeat(2,minmax(0,1fr));}.executive-page .ex-discipline-grid {grid-template-columns:repeat(2,minmax(0,1fr));}.executive-page .ex-feature{gap:1.4rem;}}
+@media(max-width:620px){.executive-page .ex-feature,.executive-page .ex-index {grid-template-columns:1fr;}.executive-page .ex-feature.reverse .ex-visual {order:0;}.executive-page .ex-feature h3 {font-size:1.6rem;}.executive-page .ex-principle{padding:.9rem;}.executive-page .ex-discipline-grid {gap:0 1rem;}.executive-page .ex-jumps{gap:.5rem 1rem;}}
+@media(max-width:370px){.executive-page .ex-principles,.executive-page .ex-discipline-grid{grid-template-columns:1fr;}}
+</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -34,74 +92,59 @@
     </div>
   </header>
 
-  <main id="main">
-    <div class="intro">
-      <div class="wrap">
-        <p class="crumb"><a href="/work/">Work</a> <span aria-hidden="true">/</span> Executive communications</p>
-        <h1>Executive communications and thought leadership</h1>
-      </div>
-    </div>
-    <div class="wrap work expertise-page">
-      
-      <div>
-
-          <p class="lede">I provide strategic communications counsel to senior executives, from the Chairperson and CFO at REC to the Founder and CEO at Moonlite Labs, developing speeches, executive messaging, briefing materials and speaker materials.</p>
-          <div class="cards">
-            <a class="card" href="/assets/ads/cmd-01.jpg" data-doc="cmd">
-              <div class="thumb"><img src="/assets/ads/cmd-01.jpg" alt="Published feature, Sustainable Finance for Viksit Bharat, excerpts from the Chairman's speech at the 55th Annual General Meeting" loading="lazy"></div>
-              <p class="tags">Executive communications · REC Limited · 2024</p>
-              <h3>Chairman's message to shareholders</h3>
-              <p class="desc">The Chairman's speech at REC's 55th Annual General Meeting adapted into a published newspaper feature for a national audience.</p>
-              <p class="mine"><b>My role</b> Worked with the Chairman on content, design and photographs, added performance data and planned the media placement.</p>
-              <span class="go">View the feature</span>
-            </a>
-            <a class="card" href="https://cprstoronto.com/2026/02/10/the-communicators-guide-to-responsible-ai-chatbot-deployment-7-key-considerations/" target="_blank" rel="noopener">
-              <div class="thumb"><img src="/assets/site/chatbot-article.jpg" alt="A person typing into an AI chatbot on a laptop" loading="lazy"></div>
-              <p class="tags">Bylined article · CPRS Toronto · Feb 2026</p>
-              <h3>Responsible AI chatbot deployment</h3>
-              <p class="desc">My guest article argues communications and marketing teams should shape customer-facing AI chatbots from the start, with seven practical considerations.</p>
-              <span class="go">Read the article &#8599;</span>
-            </a>
-            <a class="card" href="https://conference.virtualreality.to/events/moonlite-media/" target="_blank" rel="noopener">
-              <div class="thumb"><img src="/assets/site/vrto-session.jpg" alt="VRTO 2026 conference branding, OCAD University, June 24 to 26, 2026" loading="lazy"></div>
-              <p class="tags">Executive thought leadership · Jun 2026</p>
-              <h3>Founder and CEO session description</h3>
-              <p class="desc">The description for the founder's featured talk at VRTO, part of the speaking and exhibition partnership I secured.</p>
-              <span class="go">See the session &#8599;</span>
-            </a>
-            <a class="card" href="https://conference.virtualreality.to/speaker/adam-fainman/" target="_blank" rel="noopener">
-              <div class="thumb"><img src="/assets/site/vrto-speaker.jpg" alt="Adam Fainman on the VRTO 2026 speaker list" loading="lazy"></div>
-              <p class="tags">Speaker positioning · 2026</p>
-              <h3>Founder and CEO speaker bio</h3>
-              <p class="desc">A VRTO speaker biography connecting the founder's background in art, computer science and AI to the company's mission.</p>
-              <span class="go">Read the bio &#8599;</span>
-            </a>
-          </div>
-          <h3 class="sub">Leadership visibility series, REC Limited</h3>
-          <div class="cards">
-            <a class="card" href="https://www.linkedin.com/posts/reclindia_hr-recleadersspeak-recleaderslens-activity-7202308768489955328-57jW" target="_blank" rel="noopener">
-              <div class="thumb fit"><img src="/assets/rec/rec-lead-1.jpg" alt="REC LinkedIn post featuring the Executive Director (HR) in a video on hiring and young talent" loading="lazy"></div>
-              <p class="tags">Executive video · LinkedIn</p>
-              <h3>Hiring and young talent</h3>
-              <span class="go">View on LinkedIn &#8599;</span>
-            </a>
-            <a class="card" href="https://www.instagram.com/reel/C7ysSASRkTo/" target="_blank" rel="noopener">
-              <div class="thumb fit"><img src="/assets/rec/rec-lead-2.jpg" alt="REC Instagram reel featuring the Executive Director (CSR) on women empowerment initiatives" loading="lazy"></div>
-              <p class="tags">Executive video · Instagram</p>
-              <h3>Women empowerment initiatives</h3>
-              <span class="go">View on Instagram &#8599;</span>
-            </a>
-            <a class="card" href="https://www.linkedin.com/posts/reclindia_recleadersspeak-recleaderslens-reclimited-activity-7236356913775394816-7D5z" target="_blank" rel="noopener">
-              <div class="thumb fit"><img src="/assets/rec/rec-lead-3.jpg" alt="REC LinkedIn post featuring the Executive Director (Entity Appraisal) on credit appraisal" loading="lazy"></div>
-              <p class="tags">Executive video · LinkedIn</p>
-              <h3>Credit appraisal</h3>
-              <span class="go">View on LinkedIn &#8599;</span>
-            </a>
-          </div>
-        
-        <p class="related"><a class="textlink" href="/writing/">View selected writing samples</a> for additional examples of executive, financial and corporate communications.</p>
-        
-      <p class="related"><a class="textlink" href="/work/">Back to all work</a></p></div></div></main>
+  <main id="main" class="executive-page">
+<section class="wrap ex-hero" aria-labelledby="ex-title">
+  <p class="crumb"><a href="/work/">Work</a> <span aria-hidden="true">/</span> Executive communications</p>
+  <h1 id="ex-title">Executive communications and thought leadership</h1>
+  <p class="ex-deck">I help senior leaders communicate business strategy, shape their public voice and build meaningful connections with stakeholders.</p>
+  <p class="ex-intro">My experience spans strategic counsel and executive communications for the Chairperson, CFO and senior leadership of REC Limited, a publicly listed energy finance enterprise, and the Founder and CEO of Moonlite Labs, a Canadian generative AI company.</p>
+  <nav class="ex-jumps" aria-label="On this page"><a href="#approach">My approach</a><a href="#capabilities">Channels &amp; formats</a><a href="#selected-work">Selected work</a><a href="#writing-samples">Writing samples</a></nav>
+</section>
+<section class="ex-section" id="approach" aria-labelledby="ex-approach-title"><div class="wrap">
+  <div class="ex-head"><h2 id="ex-approach-title">My approach</h2></div>
+  <div class="ex-principles"><article class="ex-principle"><svg class="ex-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5M8 10.5h5"/></svg><h3>Research-led</h3><p>Business context, audience needs, policy developments and evidence inform the narrative.</p></article><article class="ex-principle"><svg class="ex-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.8 8.6c0 4.6-8.8 10-8.8 10S3.2 13.2 3.2 8.6A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.8 1.6Z"/></svg><h3>Human-centred</h3><p>Connect business priorities and complex ideas with stories people can relate to.</p></article><article class="ex-principle"><svg class="ex-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16v12H9l-5 4zM8 8h8m-8 4h5"/></svg><h3>Authentic executive voice</h3><p>Shape clear, credible messaging that reflects the leader's perspective and audience.</p></article><article class="ex-principle"><svg class="ex-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2v4m0 12v4M2 12h4m12 0h4M5 5l3 3m8 8 3 3m0-14-3 3M8 16l-3 3"/><circle cx="12" cy="12" r="4"/></svg><h3>Responsible innovation</h3><p>Use emerging tools and creative formats while keeping human judgment and trust at the centre.</p></article></div>
+</div></section>
+<section class="ex-section ex-capabilities" id="capabilities" aria-labelledby="ex-cap-title"><div class="wrap">
+  <div class="ex-head"><h2 id="ex-cap-title">From strategy to delivery</h2><p>Executive communications across internal and external audiences, with the format and channel chosen to serve the communication objective.</p></div>
+  <div class="ex-discipline-grid"><article class="ex-discipline"><h3><svg class="ex-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 20 4-1 12-12-3-3L5 16zM14 7l3 3M4 20l4-1"/></svg>Executive counsel &amp; writing</h3><p>Strategic narrative, issues monitoring and stakeholder-sensitive messaging.</p><p class="ex-formats">Speeches · presentations · briefing notes · talking points · executive messages</p></article><article class="ex-discipline"><h3><svg class="ex-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2m-7 9v3m-4 0h8"/></svg>Thought leadership &amp; positioning</h3><p>Proactive visibility aligned with business priorities and relevant industry conversations.</p><p class="ex-formats">Conferences · panels · speaker proposals · talk abstracts · biographies</p></article><article class="ex-discipline"><h3><svg class="ex-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5h18v14H3zM6 8h5v5H6zM14 8h4m-4 4h4M6 16h12"/></svg>PR &amp; media engagement</h3><p>Executive preparation, reputation and engagement with external audiences.</p><p class="ex-formats">Broadcast · print · digital media · podcasts · press conferences</p></article><article class="ex-discipline"><h3><svg class="ex-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2v4m0 12v4M2 12h4m12 0h4M5 5l3 3m8 8 3 3m0-14-3 3M8 16l-3 3"/><circle cx="12" cy="12" r="4"/></svg>Digital &amp; social storytelling</h3><p>Extend leadership visibility through accessible multimedia and corporate digital channels.</p><p class="ex-formats">Corporate social media · leadership videos · web content</p></article><article class="ex-discipline"><h3><svg class="ex-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3"/><path d="M3 19v-2a6 6 0 0 1 12 0v2m2-13a3 3 0 0 1 0 6m0 2a5 5 0 0 1 4 5"/></svg>Employee &amp; leadership communications</h3><p>Connect people with organizational direction and leadership perspectives.</p><p class="ex-formats">Town halls · all-staff messages · leadership forums · intranet · newsletters</p></article><article class="ex-discipline"><h3><svg class="ex-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 4 4 7 8 9 4-2 8-5 8-9V6zM9 12l2 2 4-4"/></svg>Financial, governance &amp; change</h3><p>Support high-stakes communications with accuracy, discretion and context.</p><p class="ex-formats">AGM and annual report messages · board briefings · change updates · Q&A</p></article></div>
+</div></section>
+<section class="ex-section" id="selected-work" aria-labelledby="ex-work-title"><div class="wrap">
+  <div class="ex-head"><h2 id="ex-work-title">Selected work</h2></div>
+  <article class="ex-feature" aria-labelledby="ex-visibility">
+    <figure class="ex-visual"><a class="ex-photo" href="/case-studies/gento/"><img src="/assets/cases/gento-panel.webp" width="1800" height="1013" alt="Industry speakers on the GenTO panel on AI in visual effects and post-production" loading="lazy" decoding="async"></a><figcaption>GenTO AI Film Festival, Toronto · December 2026</figcaption></figure>
+    <div><p class="ex-kicker">Moonlite Labs · Executive positioning · 2026</p><h3 id="ex-visibility">Building executive visibility in Canada's AI sector</h3><p class="ex-description">I identify opportunities that align the Founder and CEO's expertise with business priorities and the audiences Moonlite Labs serves. I secured a featured talk at VRTO and arranged his participation in GenTO's panel on AI in visual effects and post-production, an area directly relevant to customers.</p><p class="ex-detail"><strong>My contribution:</strong> Opportunity development, partnership negotiations, speaker positioning, talk abstract and biography, and promotional communications. At GenTO, the panel prompted attendees to continue conversations with our team at the booth.</p><div class="ex-links"><a href="/case-studies/gento/">Read GenTO case study &rarr;</a><a href="/writing/vrto/">View VRTO speaker materials &rarr;</a></div></div>
+  </article>
+  <article class="ex-feature reverse" aria-labelledby="ex-shareholders">
+    <figure class="ex-visual"><a class="ex-photo document" href="/assets/ads/cmd-01.jpg" data-doc="cmd"><img src="/assets/ads/cmd-01.jpg" alt="Published newspaper feature Sustainable Finance for Viksit Bharat, adapted from the Chairman's AGM speech" loading="lazy" decoding="async"></a><figcaption>Published adaptation of the Chairman's 55th AGM message · REC Limited</figcaption></figure>
+    <div><p class="ex-kicker">REC Limited · Executive writing · 2024</p><h3 id="ex-shareholders">Communicating business performance to shareholders</h3><p class="ex-description">Working with the Chairman, I adapted his AGM speech into a newspaper feature for investors and a broader national audience. I distilled the strategic and financial messages, incorporated performance data and selected imagery to communicate the company's business direction and contribution to India's energy sector.</p><p class="ex-detail"><strong>My contribution:</strong> Editorial adaptation, financial storytelling, visual direction and media placement planning.</p><div class="ex-links"><a href="/assets/ads/cmd-01.jpg" data-doc="cmd">View published feature &rarr;</a><a href="/writing/agm/">Writing sample &rarr;</a></div></div>
+  </article>
+  <article class="ex-feature" aria-labelledby="ex-leaderspeak">
+    <figure class="ex-visual"><div class="ex-video-grid">
+      <a href="https://www.linkedin.com/posts/reclindia_hr-recleadersspeak-recleaderslens-activity-7202308768489955328-57jW" target="_blank" rel="noopener"><img src="/assets/rec/rec-lead-1.jpg" alt="Executive Director HR featured in a LeaderSpeak video" loading="lazy" decoding="async"><span>Hiring &amp; young talent &#8599;</span></a>
+      <a href="https://www.instagram.com/reel/C7ysSASRkTo/" target="_blank" rel="noopener"><img src="/assets/rec/rec-lead-2.jpg" alt="Executive Director CSR featured in a LeaderSpeak video" loading="lazy" decoding="async"><span>Women's empowerment &#8599;</span></a>
+      <a href="https://www.linkedin.com/posts/reclindia_recleadersspeak-recleaderslens-reclimited-activity-7236356913775394816-7D5z" target="_blank" rel="noopener"><img src="/assets/rec/rec-lead-3.jpg" alt="Executive Director Entity Appraisal featured in a LeaderSpeak video" loading="lazy" decoding="async"><span>Credit appraisal &#8599;</span></a>
+    </div><figcaption>Selected <em>LeaderSpeak</em> videos on REC's corporate social channels.</figcaption></figure>
+    <div><p class="ex-kicker">REC Limited · Leadership communications</p><h3 id="ex-leaderspeak">Making leadership more accessible through video</h3><p class="ex-description">I created <em>LeaderSpeak</em>, a series featuring senior executives and department heads, to make organizational priorities, departmental responsibilities and achievements more accessible to employees across REC's geographically dispersed workforce.</p><p class="ex-detail"><strong>My contribution:</strong> Series concept and leadership storytelling, using short-form video to explain topics ranging from people strategy and social impact to financial processes.</p><div class="ex-links"><a href="/work/internal-communications/">Explore employee communications &rarr;</a></div></div>
+  </article>
+  <article class="ex-feature reverse" aria-labelledby="ex-media">
+    <figure class="ex-visual"><a class="ex-photo" href="/work/events/"><img src="/assets/events/rec-media.webp" alt="REC Limited executive media interaction in New Delhi in May 2023" loading="lazy" decoding="async"></a><figcaption>REC executive media interaction · New Delhi, India</figcaption></figure>
+    <div><p class="ex-kicker">REC Limited &amp; Moonlite Labs · Executive PR</p><h3 id="ex-media">Executive media relations and public positioning</h3><p class="ex-description">At REC, I secured and coordinated more than 50 executive interviews annually with national television, print and digital media in India. My work included media statements, briefing materials, backgrounders and press conference support. At Moonlite Labs, I support the Founder and CEO's interview coordination and preparation, including the Building Manitoba Podcast.</p><p class="ex-detail"><strong>My contribution:</strong> Media engagement, executive messaging and preparation, with attention to audience relevance and reputation.</p><div class="ex-links"><a href="/work/corporate-communications/">Explore corporate communications &amp; PR &rarr;</a><a href="https://moonlitelabs.com/newsroom/" target="_blank" rel="noopener">Moonlite Labs newsroom &#8599;</a></div></div>
+  </article>
+</div></section>
+<section class="ex-section" id="writing-samples" aria-labelledby="ex-writing-title"><div class="wrap">
+  <div class="ex-head"><h2 id="ex-writing-title">Selected writing &amp; thought leadership</h2></div>
+  <div class="ex-index"><div><h3>Executive &amp; corporate writing</h3><ul>
+  <li><a href="/writing/agm/"><strong>Chairman's message to shareholders</strong><small>Executive speech adaptation · REC Limited</small><i aria-hidden="true">&rarr;</i></a></li>
+  <li><a href="/writing/vrto/"><strong>Founder &amp; CEO talk abstract and biography</strong><small>Speaker positioning · Moonlite Labs</small><i aria-hidden="true">&rarr;</i></a></li>
+  <li><a href="/writing/financial-results/"><strong>Annual financial results, FY21</strong><small>Financial communications · REC Limited</small><i aria-hidden="true">&rarr;</i></a></li>
+  <li><a href="/writing/green-bond/"><strong>Inaugural Euro-Yen green bond</strong><small>Capital markets communications · REC Limited</small><i aria-hidden="true">&rarr;</i></a></li>
+  </ul></div><div><h3>Research-led perspectives</h3><ul>
+  <li><a href="/writing/ai-chatbots/"><strong>Responsible AI chatbot deployment</strong><small>Personal bylined thought leadership · CPRS Toronto</small><i aria-hidden="true">&rarr;</i></a></li>
+  <li><a href="/writing/seedance/"><strong>Seedance and AI-powered filmmaking</strong><small>Technology analysis · Moonlite Labs</small><i aria-hidden="true">&rarr;</i></a></li>
+  </ul></div></div>
+</div></section>
+<section class="ex-section" aria-label="Related work"><div class="wrap ex-related"><a class="textlink" href="/work/">&larr; Back to all work</a><a class="textlink" href="/work/internal-communications/">Internal &amp; change communications &rarr;</a><a class="textlink" href="/writing/">All writing samples &rarr;</a></div></section>
+</main>
 
   <footer class="site-foot">
     <div class="wrap">

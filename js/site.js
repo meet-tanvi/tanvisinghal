@@ -63,19 +63,19 @@
 
   /* Document reader */
   var DOCS = {
-    book: { prefix: 'assets/book/p-', total: 88, title: 'A Journey Towards Infinity' },
-    'case': { prefix: 'assets/case/c-', total: 8, title: 'From Vaults to Screens, BFI Replay case study' },
-    csr: { prefix: 'assets/csr/s-', total: 18, title: 'Partnerships for Society' },
-    lives: { prefix: 'assets/lives/p-', total: 51, title: 'Lighting Lives' },
-    smiles: { prefix: 'assets/smiles/p-', total: 27, title: 'Powering Smiles' },
-    sym: { prefix: 'assets/press/sym-', total: 2, title: 'Press release, REC Foundation CSR Symposium' },
-    dis: { prefix: 'assets/press/dis-', total: 2, title: 'Press release, Integrated Digital Platform workshop' },
-    res: { prefix: 'assets/press/res-', total: 1, title: 'Press release, Annual financial results FY21' },
-    gb: { prefix: 'assets/press/gb-', total: 2, title: 'Press release, Inaugural Euro-Yen green bond' },
-    growth: { prefix: 'assets/ads/growth-', total: 1, title: "REC: Energizing India's Growth Story" },
-    cmd: { prefix: 'assets/ads/cmd-', total: 1, title: "Chairman's message to shareholders" },
-    fortune: { prefix: 'assets/ads/fortune-', total: 1, title: 'Funding a Powerful Future' },
-    smart: { prefix: 'assets/ads/smart-', total: 2, title: 'Smart metering campaign' }
+    book: { prefix: '/assets/book/p-', total: 88, title: 'A Journey Towards Infinity' },
+    'case': { prefix: '/assets/case/c-', total: 8, title: 'From Vaults to Screens, BFI Replay case study' },
+    csr: { prefix: '/assets/csr/s-', total: 18, title: 'Partnerships for Society' },
+    lives: { prefix: '/assets/lives/p-', total: 51, title: 'Lighting Lives' },
+    smiles: { prefix: '/assets/smiles/p-', total: 27, title: 'Powering Smiles' },
+    sym: { prefix: '/assets/press/sym-', total: 2, title: 'Press release, REC Foundation CSR Symposium' },
+    dis: { prefix: '/assets/press/dis-', total: 2, title: 'Press release, Integrated Digital Platform workshop' },
+    res: { prefix: '/assets/press/res-', total: 1, title: 'Press release, Annual financial results FY21' },
+    gb: { prefix: '/assets/press/gb-', total: 2, title: 'Press release, Inaugural Euro-Yen green bond' },
+    growth: { prefix: '/assets/ads/growth-', total: 1, title: "REC: Energizing India's Growth Story" },
+    cmd: { prefix: '/assets/ads/cmd-', total: 1, title: "Chairman's message to shareholders" },
+    fortune: { prefix: '/assets/ads/fortune-', total: 1, title: 'Funding a Powerful Future' },
+    smart: { prefix: '/assets/ads/smart-', total: 2, title: 'Smart metering campaign' }
   };
 
   var triggers = document.querySelectorAll('[data-doc]');
@@ -194,51 +194,51 @@
 
 
 /* Separate case study navigation. */
-(function(){var nav=document.querySelector('.site-nav');if(!nav)return;var work=nav.querySelector('a[href="work.html"]');if(!work||nav.querySelector('a[href="case-studies.html"]'))return;var a=document.createElement('a');a.href='case-studies.html';a.textContent='Case Studies';if(/\/case-[^/]+\.html$/.test(location.pathname)){work.removeAttribute('aria-current');a.setAttribute('aria-current','page');}work.after(a);})();
+(function(){var nav=document.querySelector('.site-nav');if(!nav)return;var work=nav.querySelector('a[href="/work/"], a[href="work.html"]');if(!work||nav.querySelector('a[href="/case-studies/"], a[href="case-studies.html"]'))return;var a=document.createElement('a');a.href='/case-studies/';a.textContent='Case Studies';if(/\/case-studies(?:\/|$)|\/case-[^/]+\.html$/.test(location.pathname)){work.removeAttribute('aria-current');a.setAttribute('aria-current','page');}work.after(a);})();
 /* Shared Work dropdown: the Work label and chevron form one disclosure button.
    Only the dropdown links navigate; the original link remains a no-script fallback. */
 (function () {
   'use strict';
   if (!document.querySelector('link[href*="css/site.css"]')) return;
-  var link = document.querySelector('.site-nav > a[href="work.html"]');
+  var link = document.querySelector('.site-nav > a[href="/work/"], .site-nav > a[href="work.html"]');
   if (!link || document.querySelector('.site-nav .work-menu')) return;
 
   var items = [
   [
     "All Work",
-    "work.html"
+    "/work/"
   ],
   [
     "Corporate Communications & PR",
-    "work-corporate.html"
+    "/work/corporate-communications/"
   ],
   [
     "Executive Communications",
-    "work-executive.html"
+    "/work/executive-communications/"
   ],
   [
     "Internal & Change Communications",
-    "work-internal.html"
+    "/work/internal-communications/"
   ],
   [
     "Marketing & Brand",
-    "work-marketing.html"
+    "/work/marketing-brand/"
   ],
   [
     "Events & Experiential Marketing",
-    "work-events.html"
+    "/work/events/"
   ],
   [
     "Digital & Social Media",
-    "work-digital.html"
+    "/work/digital-social-media/"
   ],
   [
     "Partnerships & Business Development",
-    "work-partnerships.html"
+    "/work/partnerships/"
   ],
   [
     "CSR & Community Impact",
-    "work-impact.html"
+    "/work/community-impact/"
   ]
 ];
   var holder = document.createElement('div');
@@ -265,7 +265,7 @@
     a.href = item[1];
     a.textContent = item[0];
     if (index === 0) a.className = 'work-menu-all';
-    var currentPath = location.pathname.split('/').pop() || 'index.html';
+    var currentPath = location.pathname.replace(/index\.html$/, '');
     if (item[1].indexOf('#') === -1 && currentPath === item[1]) {
       a.setAttribute('aria-current', 'page');
     }
@@ -291,4 +291,4 @@
 })();
 
 /* Keep writing samples contextual on older pages. */
-document.querySelectorAll('.site-nav > a[href="writing.html"]').forEach(function(a){a.remove();});
+document.querySelectorAll('.site-nav > a[href="/writing/"], .site-nav > a[href="writing.html"]').forEach(function(a){a.remove();});

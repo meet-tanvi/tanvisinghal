@@ -209,10 +209,6 @@
     "work.html"
   ],
   [
-    "Communications & Reputation",
-    null
-  ],
-  [
     "Corporate Communications & PR",
     "work-corporate.html"
   ],
@@ -225,10 +221,6 @@
     "work-internal.html"
   ],
   [
-    "Brand & Audience Engagement",
-    null
-  ],
-  [
     "Marketing & Brand",
     "work-marketing.html"
   ],
@@ -239,10 +231,6 @@
   [
     "Digital & Social Media",
     "work-digital.html"
-  ],
-  [
-    "Partnerships & Impact",
-    null
   ],
   [
     "Partnerships & Business Development",
@@ -273,7 +261,6 @@
   panel.id = 'work-menu-panel';
   panel.hidden = true;
   items.forEach(function (item, index) {
-    if (!item[1]) { var heading = document.createElement('div'); heading.className = 'work-menu-group'; heading.textContent = item[0]; panel.appendChild(heading); return; }
     var a = document.createElement('a');
     a.href = item[1];
     a.textContent = item[0];

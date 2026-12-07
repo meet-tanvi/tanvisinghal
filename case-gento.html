@@ -13,6 +13,24 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="css/site.css?v=20261201teal">
   <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("tsPortfolioTheme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <style>
+    /* Secondary portfolio navigation, deliberately outside the case study. */
+    .related-nav { background: var(--tint); border-top: 1px solid var(--line); padding-block: 2rem 2.25rem; }
+    .related-nav-head { display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:.6rem 1.5rem; margin-bottom:1rem; }
+    .related-nav-head h2 { font-family:var(--sans); font-size:1.2rem; font-weight:600; line-height:1.4; letter-spacing:0; margin:0; color:var(--ink); }
+    .related-nav-all { color:var(--accent); font-size:.875rem; font-weight:600; text-underline-offset:3px; }
+    .related-nav-all:hover { text-decoration:underline; }
+    .related-nav-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.85rem; }
+    .related-nav-card { display:grid; grid-template-columns:5.5rem minmax(0,1fr) auto; align-items:center; gap:.8rem; min-width:0; padding:.7rem; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); color:var(--ink); text-decoration:none; }
+    .related-nav-card:hover { border-color:var(--accent); }
+    .related-nav-card img { display:block; width:100%; aspect-ratio:4 / 3; object-fit:cover; border-radius:5px; }
+    .related-nav-copy { display:grid; gap:.2rem; min-width:0; }
+    .related-nav-copy small { color:var(--soft); font-size:.69rem; font-weight:600; text-transform:uppercase; letter-spacing:.05em; }
+    .related-nav-copy strong { font-size:.88rem; font-weight:600; line-height:1.35; }
+    .related-nav-arrow { color:var(--accent); align-self:start; font-size:1rem; }
+    @media(max-width:850px) { .related-nav-grid { grid-template-columns:1fr; } .related-nav-card { grid-template-columns:5.5rem minmax(0,1fr) auto; } }
+    @media(max-width:480px) { .related-nav { padding-block:1.5rem; } }
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -108,18 +126,35 @@
         </div>
       </div>
     </section>
-    <div class="wrap">
-      <section class="fx-sec" aria-labelledby="h-related">
-        <h2 id="h-related" class="fx-related-title">Related work</h2>
-        <div class="fx-links">
-          <a href="https://www.gento.ca/" target="_blank" rel="noopener"><small>Festival</small><b>GenTO AI Film Festival</b><i aria-hidden="true">&#8599;</i></a>
-          <a href="work-events.html"><small>Portfolio</small><b>Events &amp; Experiential Marketing</b><i aria-hidden="true">&rarr;</i></a>
-          <a href="case-tiff.html"><small>Case study</small><b>TIFF: The Market</b><i aria-hidden="true">&rarr;</i></a>
-          <a href="case-studies.html"><small>Explore</small><b>All case studies</b><i aria-hidden="true">&rarr;</i></a>
-        </div>
-      </section>
-    </div>
   </main>
+
+  <aside class="related-nav" aria-labelledby="h-related">
+    <div class="wrap">
+      <nav aria-labelledby="h-related">
+        <div class="related-nav-head">
+          <h2 id="h-related">Related work</h2>
+          <a class="related-nav-all" href="case-studies.html">All case studies <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <div class="related-nav-grid">
+          <a class="related-nav-card" href="https://www.gento.ca/" target="_blank" rel="noopener noreferrer">
+            <img src="assets/cases/gento-award-slide.webp" alt="" loading="lazy" decoding="async">
+            <span class="related-nav-copy"><small>Festival website</small><strong>GenTO AI Film Festival</strong></span>
+            <span class="related-nav-arrow" aria-hidden="true">&#8599;</span>
+          </a>
+          <a class="related-nav-card" href="work-events.html">
+            <img src="assets/events/vrto-engagement.webp" alt="" loading="lazy" decoding="async">
+            <span class="related-nav-copy"><small>Portfolio</small><strong>Events &amp; Experiential Marketing</strong></span>
+            <span class="related-nav-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="related-nav-card" href="case-tiff.html">
+            <img src="assets/cases/tiff-team.jpg" alt="" loading="lazy" decoding="async">
+            <span class="related-nav-copy"><small>Case study</small><strong>TIFF: The Market</strong></span>
+            <span class="related-nav-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </aside>
 
   <footer class="site-foot">
     <div class="wrap">

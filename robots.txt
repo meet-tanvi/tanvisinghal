@@ -1,4 +1,6 @@
+# Allow page crawling so search engines can see the noindex directives.
 User-agent: *
 Allow: /
 
-Sitemap: https://tanvisinghal.com/sitemap.xml
+User-agent: Googlebot-Image
+Disallow: /
